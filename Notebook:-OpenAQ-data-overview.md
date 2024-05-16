@@ -46,6 +46,6 @@
 <img src="https://github.com/ECMWFCode4Earth/vAirify/assets/80361118/ec1a1b67-a7ab-4ebe-9152-9f964dfac679" width="800">
 
 ## Conclusions
-1. no useful data for any pollutant for $\sim$ half of all cities in OpenAQ data -> might need to consider additional data sources
+1. no useful data for any pollutant for $\sim$ half of all cities in OpenAQ data -> might need to consider [[additional data sources|Air pollution data sources]]
 2. spurious data/outliers for most cities -> robust quality screening will be necessary to detect and remove these data
 3. large spread between sensors within some cities -> develop methods to generate city-level estimates
