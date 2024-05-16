@@ -20,4 +20,15 @@
 - average of $\sim$ 9 stations per location
 - most measurements for $PM_{2.5}$, fewest for $SO_{2}$ and $O_{3}$
 
-![openaq_availability_global_maps_2024-05-16](https://github.com/ECMWFCode4Earth/vAirify/assets/80361118/c92bc6af-be88-42db-9e7b-a8fc536f70d7)
+<img src="https://github.com/ECMWFCode4Earth/vAirify/assets/80361118/c92bc6af-be88-42db-9e7b-a8fc536f70d7" width="800">
+
+### Local Variability
+- consistency between stations within the same city/region highly variable (e.g. see below for dominant diurnal ozone cycle in Warsaw; large spread in Athens, non-stationary)
+<img src="https://github.com/ECMWFCode4Earth/vAirify/assets/80361118/50e827cb-7284-4329-b991-3caa4373cdc1" width="800">
+<img src="https://github.com/ECMWFCode4Earth/vAirify/assets/80361118/453c597b-1cd3-4c14-989f-7358e71cd290" width="800">
+
+- large spread across stations for all pollutants in Lima (see below)
+- e.g. for $PM_{10}$, choice of station/averaging makes difference between AQI level 1 (<20) or 6 (>150)
+<img src="https://github.com/ECMWFCode4Earth/vAirify/files/15341439/Lima_OpenAQ_individual_pollutants_20240510_20240516.pdf" width="800">
+
+
