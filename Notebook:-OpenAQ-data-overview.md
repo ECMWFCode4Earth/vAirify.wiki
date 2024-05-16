@@ -28,7 +28,7 @@
 <img src="https://github.com/ECMWFCode4Earth/vAirify/assets/80361118/453c597b-1cd3-4c14-989f-7358e71cd290" width="800">
 
 - air quality stations likely clustered around pollution hot spots, e.g. see $SO_{2}$ peaks around large streets (Hallein A10, Hallein B159) in Salzburg
-<img src="(https://github.com/ECMWFCode4Earth/vAirify/assets/80361118/943d47c9-5f4a-468e-a9db-cb34a4dd6aba" width="800">
+<img src="https://github.com/ECMWFCode4Earth/vAirify/assets/80361118/943d47c9-5f4a-468e-a9db-cb34a4dd6aba" width="800">
 
 - large spread across stations for all pollutants in Lima (see below)
 - e.g. for $PM_{10}$, choice of station/averaging makes difference between AQI level 1 (<20) or 6 (>150)
