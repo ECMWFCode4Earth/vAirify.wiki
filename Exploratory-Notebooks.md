@@ -2,4 +2,4 @@ The `/notebooks` directory contains a collection of Jupyter Notebooks to explore
 
 Figures are saved to the `/notebooks/figures` directory and main results and conclusions for each notebook are documented following the links below:
 
-1. OpenAQ data overview
+1. [[OpenAQ data overview|Notebook: OpenAQ data overview]]
