@@ -28,3 +28,26 @@ This section lists the key criteria for air quality data aggregated onto the pla
 - historical data for custom time periods available
 - REST API allows up to 300 requests per 5 minute window or about one request per second
 - full API documentation API [here](https://docs.openaq.org/docs/getting-started)
+
+## [World Air Quality Index project](https://aqicn.org/map/world/)
+From their website:
+> The World Air Quality Index project is a non-profit project started in 2007. Its mission is to promote air pollution awareness for citizens and provide a unified and world-wide air quality information. The project is providing transparent air quality information for more than 130 countries, covering more than 250,000 air quality monitoring stations in 2,000 major cities, via those two websites: [aqicn.org](https://aqicn.org/) and [waqi.info](https://waqi.info/).
+
+### Data source criteria
+Main difference to OpenAQ: inclusion of A LOT of low-cost and citizen science sensors
+
+### Global coverage
+<img src="https://github.com/ECMWFCode4Earth/vAirify/assets/80361118/8ef596ef-543d-4f47-a2fe-a9c153fd1e12" width="800">
+
+### API
+- data can be accessed by geographical location + bounding box
+- **no historical data at the moment, online "real-time"**
+- raw pollutant data in progress
+- REST API allows up to 1000 requests per second
+- full API documentation API [here](https://aqicn.org/api/)
+
+### Comparison to OpenAQ:
+
+<img src="https://github.com/ECMWFCode4Earth/vAirify/assets/80361118/22e00070-6c30-4329-b039-3a6d498a313a" width="800">
+<img src="https://github.com/ECMWFCode4Earth/vAirify/assets/80361118/96205846-b6c1-479b-9c10-f180d178d1b2" width="800">
+
