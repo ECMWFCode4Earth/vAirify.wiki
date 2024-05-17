@@ -48,6 +48,8 @@ Main difference to OpenAQ: inclusion of A LOT of low-cost and citizen science se
 
 ### Comparison to OpenAQ:
 
+Number of stations: 11,000+ (OpenAQ) vs. 250,000 (AQICN)
+
 <img src="https://github.com/ECMWFCode4Earth/vAirify/assets/80361118/22e00070-6c30-4329-b039-3a6d498a313a" width="800">
 <img src="https://github.com/ECMWFCode4Earth/vAirify/assets/80361118/96205846-b6c1-479b-9c10-f180d178d1b2" width="800">
 
