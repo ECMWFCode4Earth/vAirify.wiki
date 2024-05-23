@@ -1,49 +1,9 @@
-{
-  "_id": {
-    "$oid": "664dc3572d46a42bae560af5"
-  },
-  "name": "Brisbane",
-  "forecast_valid_time": {
-    "$date": "2024-05-25T00:00:00.000Z"
-  },
-  "last_modified_time": {
-    "$date": "2024-05-22T13:31:18.242Z"
-  },
-  "created_time": {
-    "$date": "2024-05-22T10:05:03.003Z"
-  },
-  "location_type": "city",
-  "location": {
-    "type": "Point",
-    "coordinates": [
-      153.02809,
-      -27.46794
-    ]
-  },
-  "forecast_base_time": {
-    "$date": "2024-05-21T00:00:00.000Z"
-  },
-  "forecast_range": 96,
-  "overall_aqi_level": 1,
-  "source": "cams-production",
-  "o3": {
-    "aqi_level": 1,
-    "value": 36.55427140933723
-  },
-  "no2": {
-    "aqi_level": 1,
-    "value": 5.752628723649828
-  },
-  "so2": {
-    "aqi_level": 1,
-    "value": 1.938869150581601
-  },
-  "pm10": {
-    "aqi_level": 1,
-    "value": 7.815726497818194
-  },
-  "pm2_5": {
-    "aqi_level": 1,
-    "value": 4.804563795529749
-  }
-}
+![image](https://github.com/ECMWFCode4Earth/vAirify/assets/142179888/61c64796-7fec-4f3e-ae6c-d44f07ed3c51)
+* _id : unique id given to a document. Useful for tracking changes made to the document.
+* name: This is one of the 153 city names given by ECMWF
+* forecast_valid_time : This is the time of which the forecast corresponds to e.g. the levels are predicted to so like so at on 2024-05-25T00:00:00.000+00:00 (Start of the day)
+These increment in 3 hours. So should ideally only display 00:00, 03:00, 06:00, 09:00, 12:00, 15:00, 18:00, 21:00, 23:00.
+* last_modified_time : This refers to the last time something was changed in the document. Let's say today is Monday and we have predications for the entire week. The forecast we get today may be different CAMS new forecast release. We though AQI would be 5 on a Friday for London, but this new forecast is showing 3. Therefore our document for London would update and our last_modified_time would change to whenever that new document was uploaded.
+* created_time : This one is fairly straight forward. I run the program at XX:XX time and the new documents upserted will also convey the same time. This field should stay the same as nothing is getting replaced but rather updated.
+* location_type : CAMS has various location types. In our program we are using cities as opposed to countries.
+* 
