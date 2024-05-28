@@ -69,9 +69,9 @@ Explore backend performance to discover surprises
 |------------------------------------------------------------------------|---------------------|
 | Initial run after new model base date                                  | circa 2:17          | 
 | subsequent runs with existing gribs and database data                  | circa 46s           |
-| running the process using the same grib files, but deleting the db     | circa 55- 60s       |
+| running the process using the same grib files, but deleting the db     | circa 55-60s       |
 | running the process using the same db data but deleting the grib files | circa 1:24 - 2:05 * | 
 | running the process after deleting db data and grib files              | circa 2:04          |
-| Initial run after new model base date                                  | 00:02:17.985        |
+
 
 (*however 2 of 3 test runs were in range of 1:24 - 1:32, possible human error in outlier?)
