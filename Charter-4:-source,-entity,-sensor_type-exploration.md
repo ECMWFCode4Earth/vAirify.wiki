@@ -6,7 +6,7 @@ _Explore source, entity and sensor type with a JSON response editing tool to obs
 ### Date: 
 •	TBD
 ### Duration:
-•	1-2 hours
+•	45-90 mins
 ### Scope:
 * Using a tool similar to man in the middle proxy, to see how the system and database handles bad input in the specific key types. (Such as null)
 ### References:
