@@ -38,7 +38,7 @@ For bugs:
 # Definition of Done
 
 For all software changes:
-* Unit tested
+* Unit tested (100% coverage for new tickets)
 * Any relevant documentation updated
 
 For all changes:
