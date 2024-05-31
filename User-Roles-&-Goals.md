@@ -9,14 +9,16 @@ This page is for describing the types of user that vAirify is likely to have, an
 
 By understanding these we can help maximise the value of vAirfiy.
 
-(Note that some of the content below is conjecture and has not been validated).
 # Senior Analyst (e.g. Miha)
 ## Role
-Works in the forecast department.
+Works in Production Services within Forecast Department (see the [ECMWF How we work page](https://www.ecmwf.int/en/about/who-we-are) for the organisation structure), and is focussed on air quality forecasts.
 ## Goals
-To make sure that forecast data is available and useful.
+* To make sure that forecast data is available, accurate and useful.
+* To be able to quickly detect inaccuracies / successes.
+* To see a trend of improvement, that there are fewer outliers.  For weather forecasting in general there is the concept of a "forecast bust", where the prediction is significantly different to what happens, if something similar can be defined and measured for air pollution forecasts then this could be useful.
 ## Tasks
 To respond to reports of data inaccuracies.
+
 ## Existing Tools
 Validation reports of the CAMS global forecast model are available at https://atmosphere.copernicus.eu/eqa-reports-global-services. These are done quarterly, at the time of writing (23rd May) the most recent report covered the period up to end November 2023.
 
@@ -36,8 +38,25 @@ The AirNow site includes [maps of the air quality in the US](https://www.airnow.
 
 A few other network-specific evaluation activities and international model inter-comparison results are listed at https://atmosphere.copernicus.eu/global-services.
 
-The tools above are provided by ECMWF partners.  In addition to these there is also an internal tool that has been developed directly by the ECMWF.
+The tools above are provided by ECMWF partners.  In addition to these there is also an internal tool that has been developed directly by the ECMWF, plus a number of locally written Python scripts, which are used on-demand when an issue is raised.
 ## Frustrations / Pain Points
-Official air quality measurements do not have good coverage of the world, which limits the model evaluation that can be done.
-
 There is a significant delay between the occurrence of a large variation between a forecast and an actual reading, and that variation being known to the ECMWF.
+
+Official air quality measurements do not have good coverage of the world, which limits the model evaluation that can be done.  At the moment it's not known whether air quality measurements from other parts of the world will be of suitable accuracy to be used as a reference for model evaluation.
+
+# Senior Scientist (e.g. Mark)
+
+## Role
+Is a member of the Atmospheric Composition group within the Research Department, working on the Copernicus Atmosphere Monitoring Service.  Leads the activities related to monitoring global atmospheric composition and air quality in relation to emissions and transport of pollutants from sources such as forest fires, dust storms and volcanic eruptions.  Also works on science communication activities including media and training related to measuring and monitoring atmospheric composition.
+## Goals
+* To make sure that forecast data is available, accurate and useful.
+* To be able to quickly detect inaccuracies / successes.
+* To highlight things of interest to the media
+## Tasks
+At the beginning of each day checks a variety of charts to look for issues and points of interest.  Is interested in doing on-the-fly estimations and digging into things if they don’t look right, and is on the look-out for things that can be pushed out to the media.
+## Existing Tools
+TBC
+## Frustrations / Pain Points
+It takes a long time before the ECMWF knows about differences between forecast and actual air pollution, the public know first, which means that the ECMWF is on the back foot.
+
+It’s currently possible to check, but it means downloading everything and comparing by hand, which is time consuming.
