@@ -47,7 +47,7 @@ Official air quality measurements do not have good coverage of the world, which 
 # Senior Scientist (e.g. Mark)
 
 ## Role
-Is a member of the Atmospheric Composition group within the Research Department, working on the Copernicus Atmosphere Monitoring Service.  Leads the activities related to monitoring global atmospheric composition and air quality in relation to emissions and transport of pollutants from sources such as forest fires, dust storms and volcanic eruptions.  Also works on science communication activities including media and training related to measuring and monitoring atmospheric composition.
+A member of the Atmospheric Composition group within the Research Department, working on the Copernicus Atmosphere Monitoring Service.  Leads the activities related to monitoring global atmospheric composition and air quality in relation to emissions and transport of pollutants from sources such as forest fires, dust storms and volcanic eruptions.  Also works on science communication activities including media and training related to measuring and monitoring atmospheric composition.
 ## Goals
 * To make sure that forecast data is available, accurate and useful.
 * To be able to quickly detect inaccuracies / successes.
