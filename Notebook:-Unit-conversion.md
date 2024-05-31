@@ -49,8 +49,42 @@ We can therefore calculate the pressure on model level 137 as the mean value bet
 Multiplying the MMR with the calculated density should give us mass concentrations in $kg\ m^{-3}$ and we can compare the results of this unit conversion with the those reported at https://myftp.ecmwf.int/files/public/cams/products/cams_global_forecast/surface_concentrations/ as a sanity check.
 
 ## Results
+
+### Overall scatter
 - test results are from one random day of forecast data (30-05-12 to 31-05-12), so 8 time steps for each city
 - PM2.5 and PM10 (data from single layer already reported as mass concentrations) are identical to reference data -> correct variables and bilinear interpolation!
+- O3 and NO2 (data from multi layer reported as MMR) are close to first order, but differences of up to +/- 2 microgram
 
 <img src="https://github.com/user-attachments/files/15510642/CAMS_interpolated_vs_reference_city_data_scatter.pdf" alt="image" width="800"/>
+
+### City-level deviations
+- O3 and NO2 show deviations for all cities
+- no systematic offset visible, rather normally distributed around 0
+- deviations up to 2% of the reference value
+
+<img src="https://github.com/user-attachments/files/15512157/CAMS_interpolated_vs_reference_city_bar_charts.pdf" alt="image" width="800"/>
+
+### Spatial distribution
+
+- no clear geographical clustering
+- 10 cities with largest diff are named -> related to surface elevation?
+- e.g largest diff for high-altitude capital Bogota
+- the same cities show up as outliers when the notebook is run with forecast for different days
+
+<img src="https://github.com/ECMWFCode4Earth/vAirify/assets/80361118/cc5f031e-09c5-47c6-a041-f41f2c0e7ecc" alt="image" width="800"/>
+<img src="https://github.com/user-attachments/files/15512374/CAMS_interpolated_vs_reference_mean_deviation_air_density_scatter_plots.pdf" alt="image" width="800"/>
+
+### City-level time series
+- time series for TOP 5 cities with highest deviations
+- time series show systematic offsets per location, no wiggling around the reference value
+- temporal changes for each city visible
+
+<img src="https://github.com/user-attachments/files/15512427/CAMS_interpolated_vs_reference_top_time_series.pdf" alt="image" width="800"/>
+
+
+## Conclusions
+- single-level pollutants PM2.5 and PM10 are implemented correctly
+- multi-level pollutants O3 and NO2 unit conversion is correct to first order
+- local differences of up to 2% between our and the reference data seem to be higher in high elevation/low air density regions
+
 
