@@ -27,18 +27,18 @@ where $p (Pa)$, $T (K)$ and $\rho (kg/m^3)$ are ambient pressure, temperature an
 Air density is not directly available from the CAMS forecast, but we can get the pressure (p) and temperature (T) to calculate the density of the lowest model level.
 Temperature is available on model levels, pressure can be calculated from the surface pressure following [these instruction](https://confluence.ecmwf.int/display/CKB/ERA5%3A+compute+pressure+and+geopotential+on+model+levels%2C+geopotential+height+and+geometric+height):
 
-The model half-level pressure ($p\_half$), illustrated in Figure 2, is given by:
+The model half-level pressure ($p\_{half}$), illustrated in Figure 2, is given by:
 
 $$
-p\_half = a + b \times sp
+p\_{half} = a + b \times sp
 $$
 
 where $sp \left( sp = e^{lnsp} \right)$ is the surface pressure (and $lnsp$ is its natural logarithm).
 
-The pressure on model levels ($p\_ml$) is given by the mean of the pressures on the model half levels immediately above and below:
+The pressure on model levels ($p\_{ml}$) is given by the mean of the pressures on the model half levels immediately above and below:
 
 $$
-p\_ml = \frac{p\_half\_above + p\_half\_below}{2}
+p\_{ml} = \frac{(p\_{half-above} + p\_{half-below})}{2}
 $$
 
 We can therefore calculate the pressure on model level 137 as the mean value between the half levels 137 and 136 using this table for the coefficients a and b:
