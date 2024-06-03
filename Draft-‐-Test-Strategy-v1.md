@@ -1,6 +1,0 @@
-![overview](https://github.com/ECMWFCode4Earth/vAirify/assets/110834691/2a384ade-ab92-4a61-8747-ae555bbdff52)
-![who](https://github.com/ECMWFCode4Earth/vAirify/assets/110834691/fae4b9c0-5d77-441c-aed5-86bb13aac028)
-![what](https://github.com/ECMWFCode4Earth/vAirify/assets/110834691/8f0f39b3-dc60-404f-bb5b-4590ce136c2b)
-![where](https://github.com/ECMWFCode4Earth/vAirify/assets/110834691/18fb9c7c-22dc-41ec-a66d-029d693d4f57)
-![how](https://github.com/ECMWFCode4Earth/vAirify/assets/110834691/318faa6a-6c57-4832-b7a8-00a29cad4396)
-![when](https://github.com/ECMWFCode4Earth/vAirify/assets/110834691/b0af7c64-fc82-49ae-b82c-c203f7fa94bc)
