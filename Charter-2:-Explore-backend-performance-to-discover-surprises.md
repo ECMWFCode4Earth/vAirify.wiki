@@ -5,7 +5,7 @@ Explore backend performance to discover surprises
 * Mike Walker-Rose
 
 ### Date:
-* 28/05/24
+* 28/05/24, 04/06/24
 
 ### Duration:
 * 45 mins
@@ -19,7 +19,7 @@ Explore backend performance to discover surprises
 ### Test Approach:
 * running after CAMS update
 
-### Notes
+### Notes from 28/05
 * running after CAMS update (00:02:17.985)
 
 ![image](https://github.com/ECMWFCode4Earth/vAirify/assets/110834691/a5fcc697-e2e2-4ad1-9ae9-1f54b116af13)
@@ -75,3 +75,23 @@ Explore backend performance to discover surprises
 
 
 (*however 2 of 3 test runs were in range of 1:24 - 1:32, possible human error in outlier?)
+
+### Notes from 04/06
+* running after CAMS update (00:01:14.499)
+* re-running (00:00:18:956)
+* re-running (00:00:19:893)
+* Delete database data & re-run (00:00:37.895)
+* Delete database data & re-run (00:00:32.17)
+* Delete grib files & database data & re-run (00:01:16.459)
+* Delete grib files & database data & re-run (00:00:58.869)
+* Delete grib files & re-run (00:00:55.886)
+* Delete grib files & re-run (00:00:36.212)
+
+
+| Version                                                                | Time                |
+|------------------------------------------------------------------------|---------------------|
+| Initial run after new model base date                                  | circa 1:14          | 
+| Subsequent runs with existing gribs and database data                  | 19 - 20s            |
+| Delete only database data & re-run                                     | 32 - 37s            |
+| Delete only grib files    & re-run                                     | 36 - 55s            | 
+| running the process after deleting db data and grib files              | 58s - 1:16          |
