@@ -39,6 +39,7 @@ For bugs:
 
 For all software changes:
 * Unit tested (100% coverage for new tickets)
+* Automation tests added (where practical)
 * Any relevant documentation updated
 
 For all changes:
