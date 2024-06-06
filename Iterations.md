@@ -18,7 +18,7 @@ The following is a suggestion for how the product is built up, with the higher p
 |6|Deselection|Ability to deselect monitoring stations||
 |7|Alerts|Addition of alerts||
 |8|Map view|Incorporation of map view||
-|---|---|Bonus features|---|
+|---|---|**Bonus features**|---|
 |9|Public use|Something that is available to the general public||
 |10|Forecast length|Ability to choose forecast length||
 |11|Historical data|Ability to see a month of historical data||
