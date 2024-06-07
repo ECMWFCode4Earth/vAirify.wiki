@@ -16,9 +16,8 @@ The following is a suggestion for how the product is built up, with the higher p
 |4|Pollutants|Addition of graphs for individual pollutants||
 |5|Stations|Addition of graphs for individual monitoring stations||
 |6|Deselection|Ability to deselect monitoring stations||
-|7|Alerts|Addition of alerts||
-|8|Map view|Incorporation of map view||
+|7|Map view|Incorporation of map view||
 |---|---|**Bonus features**|---|
-|9|Public use|Something that is available to the general public||
-|10|Forecast length|Ability to choose forecast length||
-|11|Historical data|Ability to see a month of historical data||
+|8|Public use|Something that is available to the general public||
+|9|Forecast length|Ability to choose forecast length||
+|10|Historical data|Ability to see a month of historical data||
