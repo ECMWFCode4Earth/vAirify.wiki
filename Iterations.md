@@ -18,6 +18,6 @@ The following is a suggestion for how the product is built up, with the higher p
 |6|Deselection|Ability to deselect monitoring stations||
 |7|Map view|Incorporation of a map view||
 |---|---|**Bonus features**|---|
-|8|Public use|Something that is available to the general public||
-|9|Forecast length|Ability to choose forecast length||
+|8|Public use|Something that is available to the general public (e.g. something the ECMWF Press Office could point people to, or something to support the EUMETSAT training course in September) ||
+|9|Forecast length|Ability to choose forecast length (including T=0)||
 |10|Historical data|Ability to see a month of historical data||
