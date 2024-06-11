@@ -10,7 +10,8 @@
 ### Scope:
 * Performance of API with different amounts of data to return
 ### References:
-* Jmeter?
+* MongoDB
+* Postman
 ### Test Approach:
 * Seed the QA database with different amounts of data
 * Measure API response times
