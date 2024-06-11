@@ -90,3 +90,6 @@ Can't take a year of 10000
 * `valid_date_from`, `valid_date_to`, `forecast_base_time` can take numbers as parameters
 * using a year of 0000 (e.g 0000-06-11T00%3A00%3A00.000%2B00%3A00) gets a 500 response
 ![image](https://github.com/ECMWFCode4Earth/vAirify/assets/110834691/98becf97-2928-40db-9ddd-ac2fdc582e90)
+* location_name does not seem to have any kind of validation, you can use for example <>, /, - returning an empty array with status 200
+* you can send a body, I was able to send a json and a 10 paragraph string
+* it works with no headers
