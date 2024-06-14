@@ -49,14 +49,14 @@ Official air quality measurements do not have good coverage of the world, which 
 ## Role
 A member of the Atmospheric Composition group within the Research Department, working on the Copernicus Atmosphere Monitoring Service.  Leads the activities related to monitoring global atmospheric composition and air quality in relation to emissions and transport of pollutants from sources such as forest fires, dust storms and volcanic eruptions.  Also works on science communication activities including media and training related to measuring and monitoring atmospheric composition.
 ## Goals
-* To make sure that forecast data is available, accurate and useful.
+* To make sure that forecast data, and other CAMS operational data, is available, accurate and useful.
 * To be able to quickly detect inaccuracies / successes.
-* To highlight things of interest to the media
+* To highlight things of interest to the media.
 ## Tasks
-At the beginning of each day checks a variety of charts to look for issues and points of interest.  Is interested in doing on-the-fly estimations and digging into things if they don’t look right, and is on the look-out for things that can be pushed out to the media.
+At the beginning of each day checks a variety of charts to identify issues and points of interest.  Is interested in doing on-the-fly evaluation using existing tools and observations and analysing further if they don’t look right, and is on the look-out for things that can be pushed out to the media. This activity is also used to support User Support and Engagement in CAMS.
 ## Existing Tools
 TBC
 ## Frustrations / Pain Points
-It takes a long time before the ECMWF knows about differences between forecast and actual air pollution, the public know first, which means that the ECMWF is on the back foot.
+In some cases it can take a long time before ECMWF/CAMS knows about differences between forecast and actual air pollution, the public know first, which means that the ECMWF is on the back foot. Routine monitoring focusses on a limited number of forecasts/products (e.g., aerosol for wildfire, desert dust and volcanic eruptions), sometimes at the expense of other forecast products which would benefit from availability of a simplified and quick overview.
 
 It’s currently possible to check, but it means downloading everything and comparing by hand, which is time consuming.
