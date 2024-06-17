@@ -22,16 +22,49 @@ sudo apt install python3-pip
 sudo apt install python3-venv
 ```
 ### Run deploy script
+Create directory
+`mkdir /usr/config/`
 
+Run the github action `deploy`
+ssh on to the server and run in `/usr/config`
 
+```
+sudo docker compose stop
+sudo docker compose up db -d
+```
+
+The mongo database should now be running in a container
 
 ### Configuring database 
-#### LIQUIBASE
-#### run seed
+#### Run Liquibase
+Copy liquibase directory found at `deployment/database`
 
+Create file `liquibase.properties` and add url property
+
+i.e. `url: mongodb://localhost:27017/air_quality_dashboard_db`
+
+Run `liquibase update --changelog-file master_changelog.xml`
+
+#### Run seed script
+Copy from `deployment/database` to the server the files
+```
+add_cities_to_locations.py
+CAMS_locations_V1.csv
+seed_database_locations.sh
+```
+Run the `seed_database_locations.sh` shell script
+
+### Run everything
+in `/usr/config` run to start the remaining services
+
+```
+sudo docker compose up -d
+```
 
 ## Deploy Changes
-* run github action to create new image
-* run deploy script
+When a change has been made to one of the services and it needs deploying to server run the following github actions 
+
+* run the relavant github action to create new image of updated service
+* run deploy github action
 
 
