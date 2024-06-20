@@ -13,10 +13,10 @@ The following is a suggestion for how the product is built up, with the higher p
 |1|Backend|Forecast and in-situ data loaded into a database|Done|
 |2|First AQI graphs|Summary page and city view (graphs of AQI figures only, for the last 5 days)|In Progress|
 |3|Target hardware|vAirify running on the target hardware for real usage|In Progress|
-|4|Pollutants|Addition of graphs for individual pollutants||
-|5|Stations|Addition of graphs for individual monitoring stations||
-|6|Deselection|Ability to deselect monitoring stations||
-|7|Map view|Incorporation of a map view||
+|4|Pollutants|Addition of graphs for individual pollutants|In Progress|
+|5|Stations|Addition of graphs for individual monitoring stations|In Progress|
+|6|Deselection|Ability to deselect monitoring stations|In Progress|
+|7|Map view|Incorporation of a map view|In Progress|
 |---|---|**Bonus features**|---|
 |8|Public use|Something that is available to the general public (e.g. something the ECMWF Press Office could point people to, or something to support the EUMETSAT training course in September) ||
 |9|Forecast length|Ability to choose forecast length (including T=0)||
