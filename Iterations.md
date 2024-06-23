@@ -1,5 +1,5 @@
 # Key dates
-* Midterm webinar:			Wednesday 17th July or Thursday 25th July
+* Midterm webinar:			Wednesday 17th July
 * Last day of implementation phase:	Friday 30th August
 * Final Code for Earth Day:		Wednesday 18th September
 
@@ -17,7 +17,8 @@ The following is a suggestion for how the product is built up, with the higher p
 |5|Stations|Addition of graphs for individual monitoring stations|In Progress|
 |6|Deselection|Ability to deselect monitoring stations|In Progress|
 |7|Map view|Incorporation of a map view|In Progress|
+|8|Other data sources|Addition of data sources such as AQICN or Purple Air||
 |---|---|**Bonus features**|---|
-|8|Public use|Something that is available to the general public (e.g. something the ECMWF Press Office could point people to, or something to support the EUMETSAT training course in September) ||
-|9|Forecast length|Ability to choose forecast length (including T=0)||
-|10|Historical data|Ability to see a month of historical data||
+|9|Public use|Something that is available to the general public (e.g. something the ECMWF Press Office could point people to, or something to support the EUMETSAT training course in September) ||
+|10|Forecast length|Ability to choose forecast length (including T=0)||
+|11|Historical data|Ability to see a month of historical data||
