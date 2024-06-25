@@ -34,6 +34,8 @@ The AirNow site includes [maps of the air quality in the US](https://www.airnow.
 
 ![Comparison](https://github.com/ECMWFCode4Earth/vAirify/assets/62558401/7d5dec3b-a474-4eac-8890-d11244c9f963)
 
+(The red area in the west was due to [an intentional forest burn near Bend, Oregon](https://ktvz.com/news/fire-alert/2024/05/29/where-theres-smoke-tour-of-latest-prescribed-burn-west-of-bend-includes-health-officials-as-impacts-are-monitored/))
+
 ![Florida](https://github.com/ECMWFCode4Earth/vAirify/assets/62558401/6a76ba76-0aca-4c79-a38c-ab072b835590)
 
 A few other network-specific evaluation activities and international model inter-comparison results are listed at https://atmosphere.copernicus.eu/global-services.
