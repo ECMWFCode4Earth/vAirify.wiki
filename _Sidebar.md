@@ -1,4 +1,4 @@
-# My menu
+## vAirify Wiki
 
 [Home](./Home)
 
