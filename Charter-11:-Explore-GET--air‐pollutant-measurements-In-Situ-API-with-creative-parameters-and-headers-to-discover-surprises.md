@@ -64,24 +64,35 @@
   * <> and other symbols in conjunction with city, 422, "msg": "Input should be 'city'"
   * [city,city] 422, "msg": "Input should be 'city'"
 
-`location_names` - can support multiple parameters comma separated?
-  * empty 
-  * number - 
-  * negative number - 
-  * whitespace -  
-  * leading spaces - 
-  * trailing space - 
-  * middle space - "msg": 
-  * long paragraph -"msg": 
-  * <>, 
+`location_names` 
+  * empty - 200 OK, empty array
+  * number (big, small, decimal) - 200 OK, empty array
+  * negative number (big, small, decimal) - 200 OK, empty array
+  * whitespace -  200 OK, empty array
+  * leading spaces - 200 OK, empty array
+  * trailing space - 200 OK, empty array
+  * middle space - 200 OK, empty array
+  * long paragraph - 200 OK, empty array
+  * <> and other symbols - 200 OK, empty array
+  * can support multiple parameters? 
+    * Add lots of duplicates, works the same
+    * various permutations
+    * param value that doesn't exist in there
 
 `api_source`
-  * empty 
-  * number - 
-  * negative number - 
-  * whitespace -  
-  * leading spaces - 
-  * trailing space - 
-  * middle space - "msg": 
-  * long paragraph -"msg": 
-  * <>, 
+  * empty - 200 OK, empty array
+  * number (big, small, decimal) - 200 OK, empty array
+  * negative number (big, small, decimal) - 200 OK, empty array
+  * whitespace -  200 OK, empty array
+  * leading spaces - 200 OK, empty array
+  * trailing space - 200 OK, empty array
+  * middle space - 200 OK, empty array
+  * long paragraph - 200 OK, empty array
+  *  Various spellings and capitalizations of 'OpenAQ' - 200 OK, empty array
+  * <> and other symbols 200 OK, empty array
+
+### Conclusions
+* `date_from` and `date_to` 
+    * 500 internal server error if you set the year to 0000
+    * Can send a number as a date (+/-)
+* `location_names` and `api_sources` don't seem to have any validation
