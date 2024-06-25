@@ -1,5 +1,5 @@
 ### Charter:
-* Explore forecast data API using different sized databases to discover performance and accuracy
+* Explore GET air‐pollutant measurements In Situ API with creative parameters and headers to discover surprises
 
 ### Testers:
 * Mike Walker-Rose
