@@ -11,6 +11,7 @@
   * [Working Practices](./Working-Practices)
   * [User Roles and Goals](./User-Roles-&-Goals)
   * [Decision Records](./Decision-Records)
+  * [Architectural Design](./Architectural-Design)
 
   <br />
 </details>
