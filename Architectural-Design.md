@@ -1,0 +1,1 @@
+This page details the architecture of the system and gives an overview of how the various parts of the solution fits together
