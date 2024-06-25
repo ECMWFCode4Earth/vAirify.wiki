@@ -1,0 +1,50 @@
+# My menu
+
+[Home](./Home)
+
+<details>
+  <summary>Getting Started and Overview</summary>
+  <br />
+
+  * [Deployment Guide](./Deployment-Guide)
+  * [Iterations](./Iterations)
+  * [Working Practices](./Working-Practices)
+  * [User Roles and Goals](./User-Roles-&-Goals)
+  * [Decision Records](./Decision-Records)
+
+  <br />
+</details>
+
+<details>
+  <summary>Investigations and Notebooks</summary>
+  <br />
+
+  * [CAMs Schema](./CAMS-Schema)
+  * [Exploratory Notebooks](./Exploratory-Notebooks)
+  * [Forecast ETL Process](./Forecast-ETL-Process)
+  * [In Situ air pollution data sources](./In-Situ-air-pollution-data-sources)
+  * [Notebook: OpenAQ data overview](./Notebook:-OpenAQ-data-overview)
+  * [Notebook: Unit conversion](./Notebook:-Unit-conversion)
+  * [OpenAQ Invalid Readings](./OpenAQ-Invalid-Readings)
+
+  <br />
+</details>
+
+<details>
+  <summary>Testing</summary>
+  <br />
+
+  * [Test Strategy](./Vairify-Test-Strategy-1.1)
+  * [Charter 1](./Charter-1:-Explore-forecast-database-with-reference-to-latest-air-quality-forecasts-for-the-list-of-the-CNN-cities-to-discover-if-pollutant-values-are-correct-for-given-cities.)
+  * [Charter 2](./Charter-2:-Explore-backend-performance-to-discover-surprises)
+  * [Charter 3](./Charter-3:-Explore-retrieved-forecast-range-using-different-cities-to-discover-if-range-is-implemented-correctly)
+  * [Charter 4](./Charter-4:-source,-entity,-sensor_type-exploration)
+  * [Charter 5](./Charter-5:-Explore-the-in-situ-database-in-conjunction-with-Postman-to-discover-if-the-correct-data-is-being-filtered-based-on-units)
+  * [Charter 7](./Charter-7:-Explore-forecast-data-API-with-different-inputs-to-discover-input-validity)
+  * [Charter 8](./Charter-8:-Explore-forecast-data-API-using-different-sized-databases-to-discover-performance-and-accuracy)
+  * [Charter 9](./Charter-9:-Explore-Summary-In-Situ-API-with-creative-parameters-and-headers-to-discover-surprises)
+  * [Charter 10](./Charter-10:-Explore-seeding-mongoDB-documents-to-discover-surprises-when-API-retrieves-documents.)
+  * [Charter 11](./Charter-11:-Explore-GET--air‐pollutant-measurements-In-Situ-API-with-creative-parameters-and-headers-to-discover-surprises)
+
+  <br />
+</details>
