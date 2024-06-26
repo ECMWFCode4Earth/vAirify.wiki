@@ -4,10 +4,8 @@ This page details the architecture of the system and gives an overview of how th
 C4Context
       title vAirify Context Diagram
 
-      Boundary(b0, "Users") {
-        Person(User, "vAirify user")
-      }
-
+      Person(User, "vAirify user")
+      
       System(vAirify, "vAirify System", "Allows users to compare air pollutant forecasts against in-situ data")
 
       Boundary(b1, "External API's") {
@@ -18,9 +16,4 @@ C4Context
       Rel(User, vAirify, "Uses")
       Rel(vAirify, OpenAQ, "Retrieves data")
       Rel(vAirify, CAMs, "Retrieves data")
-
-      UpdateElementStyle(User, $fontColor="red", $bgColor="grey", $borderColor="red")
-      UpdateRelStyle(User, vAifify, $textColor="red", $lineColor="red", $offsetX="5")
-
-      UpdateLayoutConfig($c4ShapeInRow="3", $c4BoundaryInRow="1")
 ```
