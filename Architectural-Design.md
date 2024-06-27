@@ -13,7 +13,7 @@ To give context, the vAirify application's main requirement is to highlight vari
 Zooming in on the vAirify application slightly we can see the solution is made up of 4 applications, and 2 data stores. 
 
 <p align="center">
-  <img src="https://github.com/ECMWFCode4Earth/vAirify/assets/53617747/8513f6c9-6ecb-4eaf-af29-6540dc3385f9" alt="Container Diagram drawio"/>
+  <img src="https://github.com/ECMWFCode4Earth/vAirify/assets/53617747/263e39b2-f707-4fd3-ad84-2105a84ce57e" alt="Container Diagram drawio"/>
 </p>
 
 NB : All diagrams created using [Draw.io](https://www.drawio.com/about)
