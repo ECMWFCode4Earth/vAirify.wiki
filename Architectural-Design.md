@@ -5,7 +5,7 @@ This page details the architecture of the system and gives an overview of how th
 The vAirify application's main requirement is to highlight variations between the forecast and in-situ data for various pollutants. To this end it retrieves data from two external data providers, namely the [Copernicus Atmosphere Monitoring Service (CAMS)](https://atmosphere.copernicus.eu/) for the pollutant forecast and [OpenAQ](https://openaq.org/) for the in-situ data. The vAirify application also includes a web front end to allow ECMWF users various views of the data.
 
 <p align="center">
-  <img src="https://github.com/ECMWFCode4Earth/vAirify/assets/53617747/c8a59b16-b880-44b6-8716-e9c7a0f33785" alt="Context Diagram drawio"/>
+  <img src="https://github.com/ECMWFCode4Earth/vAirify/assets/53617747/c8ed677f-3f0d-418d-a107-2d2478eaacbb" alt="Context Diagram drawio"/>
 </p>
 
 # Application Level Overview
@@ -19,12 +19,12 @@ Below is an explanation of each of these. They are currently all hosted on a sin
 - Bitmap Image Store : This is a store of forecast data that has been preprocessed from raw GRIB files into bitmap data textures; in effect pictoral snapshots of global pollutant data at various times. This allows us to overlay these images onto a world map to show the forecasted movement of pollutants on a global scale. 
 For simplicity these are currently stored in a docker volume by the forecast ETL on the disk of the host machine. These are then referenced directly from, and served as static files by, the UI.
 - Air_Quality_Dashboard_Db : A dockerised Mongo instance serving as the main data store for the application. All forecasted and in-situ data is stored here, alongside metadata for the mapped bitmap images, and the city locations the application supports.
-- Forecast ETL : A dockerised Python script that calls CAMs to retrieve forecast data. This forecast data is download as a GRIB file which is then read and transformed for storage.
+- Forecast ETL : A dockerised Python script that calls CAMS to retrieve forecast data. This forecast data is download as a GRIB file which is then read and transformed for storage.
 - In-Situ ETL : A dockerised Python script that calls OpenAQ to retrieve in-situ data. This data is read directly from an API call and the information transformed for storage.
-In order to transform some of the In-Situ data from parts per million (ppm) to micro-grams per metre cubed (µg/m³) a temperature and surface pressure reading is required. To obtain this a forecasted value for these is used, therefore requiring calling the CAMs API here too.
+In order to transform some of the In-Situ data from parts per million (ppm) to micro-grams per metre cubed (µg/m³) a temperature and surface pressure reading is required. To obtain this a forecasted value for these is used, therefore requiring calling the CAMS API here too.
 
 <p align="center">
-  <img src="https://github.com/ECMWFCode4Earth/vAirify/assets/53617747/263e39b2-f707-4fd3-ad84-2105a84ce57e" alt="Container Diagram drawio"/>
+  <img src="https://github.com/ECMWFCode4Earth/vAirify/assets/53617747/46085635-7dd8-4cf7-bb54-bc2e329ae3bd" alt="Container Diagram drawio"/>
 </p>
 
 NB : All diagrams created using [Draw.io](https://www.drawio.com/about)
