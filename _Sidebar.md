@@ -26,7 +26,6 @@
   * [In Situ air pollution data sources](./In-Situ-air-pollution-data-sources)
   * [Notebook: OpenAQ data overview](./Notebook:-OpenAQ-data-overview)
   * [Notebook: Unit conversion](./Notebook:-Unit-conversion)
-  * [OpenAQ Invalid Readings](./OpenAQ-Invalid-Readings)
 
   <br />
 </details>
