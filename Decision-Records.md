@@ -2,6 +2,7 @@ Below is a list of decisions taken on the project, with justification.
 
 | Date     | Who      | Decision                                          | Justification |
 | :--------| :------: | :------------------------------------------------ | :------------ |
+| 26/06/24 | Team     | Pollutant values of -1 and 9999 will not be stored in the database|The -1 figures cannot relate to real world measurements, we are comfortable that these are erroneous.  For 9999, this is significantly higher than any observed value, generally readings don't go above several hundred, and very rarely breaches 1000. We have also seen in the OpenAQ code an example of 9999 being used to signify that no data exists, a practice known as Not a Number (NaN) (see [here](https://github.com/openaq/openaq-fetch/blob/main/src/adapters/southkorea.js)).|
 | 11/06/24 | Team     | UI times will all be in UTC                       | Given it's an international application all times will be displayed in UTC |
 | 11/06/24 | Team     | Open AQ measurements in ppm will be used          | After discussions with the mentors we will use the PPM measurements and put in place some functionality to convert |
 | 04/06/24 | Ajay     | [React Query](https://tanstack.com/query/latest/docs/framework/react/overview) will be used in UI for managing API data fetching, caching. Redux will not be used | This app is very simple and does not require the overhead and complexity of Redux for state management |
