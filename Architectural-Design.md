@@ -2,10 +2,12 @@ This page details the architecture of the system and gives an overview of how th
 
 # Context Overview
 
-The vAirify application's main requirement is to highlight variations between the forecast and in-situ data for various pollutants. To this end it retrieves data from two external data providers, namely the [Copernicus Atmosphere Monitoring Service (CAMS)](https://atmosphere.copernicus.eu/) for the pollutant forecast and [OpenAQ](https://openaq.org/) for the in-situ data. The vAirify application also includes a web front end to allow ECMWF users various views of the data.
+The vAirify application's main requirement is to highlight variations between the forecast and in-situ data for various pollutants. To this end it retrieves data from two external data providers, namely the [Copernicus Atmosphere Monitoring Service (CAMS)](https://atmosphere.copernicus.eu/) for the pollutant forecast and [OpenAQ](https://openaq.org/) for the in-situ data. There are plans to add additional data sources for the In-Situ data, but these are still being finalised. 
+
+The vAirify application also includes a web front end to allow ECMWF users various views of the data.
 
 <p align="center">
-  <img src="https://github.com/ECMWFCode4Earth/vAirify/assets/53617747/c8ed677f-3f0d-418d-a107-2d2478eaacbb" alt="Context Diagram drawio"/>
+  <img src="https://github.com/ECMWFCode4Earth/vAirify/assets/53617747/256e44c9-3079-481d-80e7-ef678f544f83" alt="Context Diagram drawio"/>
 </p>
 
 # Application Level Overview
@@ -24,7 +26,7 @@ For simplicity these are currently stored in a docker volume by the forecast ETL
 In order to transform some of the In-Situ data from parts per million (ppm) to micro-grams per metre cubed (µg/m³) a temperature and surface pressure reading is required. To obtain this a forecasted value for these is used, therefore requiring calling the CAMS API here too.
 
 <p align="center">
-  <img src="https://github.com/ECMWFCode4Earth/vAirify/assets/53617747/46085635-7dd8-4cf7-bb54-bc2e329ae3bd" alt="Container Diagram drawio"/>
+  <img src="https://github.com/ECMWFCode4Earth/vAirify/assets/53617747/1b5a8e0f-a170-4581-8bb8-f51b60f60741" alt="Container Diagram drawio"/>
 </p>
 
 NB : All diagrams created using [Draw.io](https://www.drawio.com/about)
