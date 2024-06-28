@@ -13,9 +13,9 @@ The following is a suggestion for how the product is built up, with the higher p
 |1|Backend|Forecast and in-situ data loaded into a database|Done|
 |2|First AQI graphs|Summary page and city view (graphs of AQI figures only, for the last 5 days)|In Progress|
 |3|Target hardware|vAirify running on the target hardware for real usage|Done|
-|4|Pollutants|Addition of graphs for individual pollutants|Done|
-|5|Stations|Addition of graphs for individual monitoring stations|Done|
-|6|Deselection|Ability to deselect monitoring stations|Done|
+|4|Pollutants|Addition of graphs for individual pollutants|In test|
+|5|Stations|Addition of graphs for individual monitoring stations|In test|
+|6|Deselection|Ability to deselect monitoring stations|In test|
 |7|Map view|Incorporation of a map view|In Progress|
 |8|Other data sources|Addition of data sources such as AQICN, Purple Air and ECMWF sources||
 |---|---|**Bonus features**|---|
