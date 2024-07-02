@@ -65,3 +65,6 @@ interpolated_data = ds.interp(
 * compare pressure and temperature to that stored in the database
 
 ![image](https://github.com/ECMWFCode4Earth/vAirify/assets/110834691/6eccb37e-a5c6-427c-ad72-e5f661231cfd)
+
+### Conclusion
+* the databse values match the manual interpolation for this data to at least 4 decimal places
