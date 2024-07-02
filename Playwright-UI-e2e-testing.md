@@ -14,6 +14,7 @@ A basic playwright test ui test will navigate to the specified page and carry ou
 We can have 10 things that the application must always do. Then instead of doing every single step manually when there are new changes, a test suite can take care of it by either running it on the new feature or actually having it as part of a pipeline to stop potentially application breaking code from being committed into the main branch.
 
 ![image](https://github.com/ECMWFCode4Earth/vAirify/assets/142179888/47b626b9-13d5-45b6-a3c1-3317bf3e988b)
+
 Here is the folder structure for playwright ui/e2e tests. 
 End to end (e2e) - These tests navigate through the application invoking many different methods and functions. Ideally tests will cover the "Happy path" and the "Unhappy Path": What should happen ideally and what shouldn't happen. An example of a happy path is "As a user I open up the application and I should see a grid of many cities with pollutant information. An unhappy path could be, "If I try to search for a city that doesn't exist then I should be met with a clear error message".
 
