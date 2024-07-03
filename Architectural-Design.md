@@ -29,4 +29,4 @@ In order to transform some of the In-Situ data from parts per million (ppm) to m
   <img src="https://github.com/ECMWFCode4Earth/vAirify/assets/53617747/1b5a8e0f-a170-4581-8bb8-f51b60f60741" alt="Container Diagram drawio"/>
 </p>
 
-NB : All diagrams created using [Draw.io](https://www.drawio.com/about)
+NB : All diagrams created using [Draw.io](https://www.drawio.com/about). The raw drawio files can be found [here](https://github.com/ECMWFCode4Earth/vAirify/tree/main/docs)
