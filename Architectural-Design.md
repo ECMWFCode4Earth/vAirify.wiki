@@ -14,7 +14,7 @@ The vAirify application also includes a web front end to allow ECMWF users vario
 
 Zooming in on the vAirify application we can see the solution is made up of 4 applications, and 2 data stores. 
 
-Below is an explanation of each of these. They are currently all hosted on a single Linux machine running [Docker](https://www.docker.com/) and [Nginx](https://nginx.org/en/).
+Below is an explanation of each of these. They are currently all hosted on a single Linux machine running [Docker](https://www.docker.com/) and [Nginx](https://nginx.org/en/) with [Journald](https://docs.datadoghq.com/integrations/journald/?tab=host) used for logging.
 
 - vAirify UI : A dockerised React user interface to highlight differences between the actual and forecasted pollutants. This includes a summary page to show global patterns and give a breadth of information across multiple cities, as well as a more detailed city view to display finer grained information.
 - vAirfiy API : A dockerised Python Fast API instance serving the UI with information from the Mongo DB store
@@ -29,4 +29,4 @@ In order to transform some of the In-Situ data from parts per million (ppm) to m
   <img src="https://github.com/ECMWFCode4Earth/vAirify/assets/53617747/1b5a8e0f-a170-4581-8bb8-f51b60f60741" alt="Container Diagram drawio"/>
 </p>
 
-NB : All diagrams created using [Draw.io](https://www.drawio.com/about). The raw drawio files can be found [here](https://github.com/ECMWFCode4Earth/vAirify/tree/main/docs)
+NB : All diagrams are created using [Draw.io](https://www.drawio.com/about), and the raw drawio files can be found [here](https://github.com/ECMWFCode4Earth/vAirify/tree/main/docs). They are based on the [C4](https://c4model.com/) visualisation model.
