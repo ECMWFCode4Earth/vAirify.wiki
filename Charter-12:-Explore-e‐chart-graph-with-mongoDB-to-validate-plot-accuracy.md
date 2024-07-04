@@ -8,7 +8,7 @@
 - 
 
 # Duration: 
-- 45 mins
+- 45 - 90 mins
 
 # Scope:
 - City page UI and mongo DB forecast entry
