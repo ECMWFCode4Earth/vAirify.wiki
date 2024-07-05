@@ -60,7 +60,7 @@ At the beginning of each day checks a variety of charts to identify issues and p
 * [Global Evaluation](https://global-eqc-server.atmosphere.copernicus.eu/pages/evaluation/?project=cams2-82&experiment=IFS)
 * [Regional Evaluation](https://regional-evaluation.atmosphere.copernicus.eu/pages/evaluation/?project=cams2-83&experiment=forecast-last-week&station=ALL&parameter=concno2)
 * [European Environment Agency air quality measurements](https://www.eea.europa.eu/data-and-maps/explore-interactive-maps/up-to-date-air-quality-data)
-
+* [Copernicus Charts](https://atmosphere.copernicus.eu/charts/packages/cams/) (e.g. for overall Aerosol Optical Depth, for individual chemistry and for fire activity analyses)
 
 ## Frustrations / Pain Points
 In some cases it can take a long time before ECMWF/CAMS knows about differences between forecast and actual air pollution, the public know first, which means that the ECMWF is on the back foot. Routine monitoring focusses on a limited number of forecasts/products (e.g., aerosol for wildfire, desert dust and volcanic eruptions), sometimes at the expense of other forecast products which would benefit from availability of a simplified and quick overview.
