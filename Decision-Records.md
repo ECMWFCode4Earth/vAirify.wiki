@@ -2,6 +2,7 @@ Below is a list of decisions taken on the project, with justification.
 
 | Date     | Who      | Decision                                          | Justification |
 | :--------| :------: | :------------------------------------------------ | :------------ |
+| 04/07/24  | Rich    | Two ETL Processes will be used as opposed to one | We have decided to use two ETL scripts, as due to the times the data is available we want to have different cron jobs calling them. This also has the benefit of ensuring one breaking doesn't affect the other in the event that happens |
 | 26/06/24 | Team     | Pollutant values of -1 and 9999 will not be stored in the database|The -1 figures cannot relate to real world measurements, we are comfortable that these are erroneous.  For 9999, this is significantly higher than any observed value, generally readings don't go above several hundred, and very rarely breaches 1000. We have also seen in the OpenAQ code an example of 9999 being used to signify that no data exists, a practice known as Not a Number (NaN) (see in the OpenAQ code [here](https://github.com/openaq/openaq-fetch/blob/main/src/adapters/southkorea.js)).|
 | 11/06/24 | Team     | UI times will all be in UTC                       | Given it's an international application all times will be displayed in UTC |
 | 11/06/24 | Team     | Open AQ measurements in ppm will be used          | After discussions with the mentors we will use the PPM measurements and put in place some functionality to convert |
