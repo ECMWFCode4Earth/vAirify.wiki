@@ -1,5 +1,5 @@
 # Charter 
-- Charter 12: Explore e-chart graph with mongoDB to validate plot accuracy of the AQI graph
+- Explore city page address/URL to find surprises.
 
 # Testers: 
 - Maxwell Nyamunda
