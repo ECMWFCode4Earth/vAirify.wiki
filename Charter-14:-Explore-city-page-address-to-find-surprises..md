@@ -14,7 +14,6 @@
 - City page UI/ Address bar
 
 # References:
-- 
 - E-charts 
 
 # Test Approach:
