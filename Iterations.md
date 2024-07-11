@@ -20,5 +20,5 @@ The following is a suggestion for how the product is built up, with the higher p
 |8|Other data sources|Addition of data sources such as AQICN, Purple Air and ECMWF sources (including ECMWF regional forecasts)||
 |---|---|**Bonus features**|---|
 |9|Public use|Something that is available to the general public (e.g. something the ECMWF Press Office could point people to, or something to support the EUMETSAT training course in September) ||
-|10|Forecast length|Ability to choose forecast length (including T=0)||
+|10|Forecast length|Ability to choose forecast window i.e. let them change the end date of the forecast comparisons (including T=0)||
 |11|Historical data|Ability to see a month of historical data||
