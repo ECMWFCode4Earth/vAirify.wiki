@@ -14,7 +14,7 @@
 - City page UI/ Address bar
 
 # References:
-- E-charts 
+- URL bar
 
 # Test Approach:
 - Enter various invalid cities and record odd behaviour. We should be met with some form of "not found page".
