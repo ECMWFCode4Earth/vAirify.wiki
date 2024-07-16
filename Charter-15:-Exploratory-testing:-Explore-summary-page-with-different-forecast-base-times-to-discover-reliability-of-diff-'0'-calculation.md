@@ -16,4 +16,12 @@
 * Navigate to deployed UI
 * Explore different base forecast dates 
 * Look for diffs of 0 and check if the pollutant values are sensible for this diff
+* should not see any differences in colour between forecast and measured for pollutants when the diff is 0
 ### Notes
+* Most recent base time where I can get a 0 is 12/07 12:00
+* went back a week, checked every 0 diff for basetimes of 00 and 12, confirmed there was no instance of the bug repeating
+![image](https://github.com/user-attachments/assets/35de435b-715a-4798-8f01-81c2296af295)
+
+### Conclusion
+Cutting test short after 25 minutes, satisfied this bug is fixed
+
