@@ -2,13 +2,6 @@
 
 The Copernicus Atmosphere Monitoring Service (CAMS) provides forecasts of air quality around the world. CAMS products have a wide reach to the general public through smartphone apps and, notably, through daily broadcasts of air quality index forecasts for different cities by CNN International. The accuracy of the forecasts in comparison to what is experienced can vary, which can be accentuated by local events, e.g. plumes from wildfires not correctly captured by the model.  The model is evaluated via extensive quality-checks against official air quality measurements, but there are parts of the world where these aren’t available.
 
-<img src="https://github.com/ECMWFCode4Earth/vAirify/assets/62558401/2a5aaff7-114e-455f-8412-afa43af0055c" width="100" 
-
-![CNN Europe](https://github.com/ECMWFCode4Earth/vAirify/assets/62558401/2a5aaff7-114e-455f-8412-afa43af0055c | width=100)
-
-![CNN Europe](https://github.com/ECMWFCode4Earth/vAirify/assets/62558401/2a5aaff7-114e-455f-8412-afa43af0055c)
-
-
 # The opportunity
 
 The rise of affordable air quality sensors and data aggregation sites such as OpenAQ means that there are in-situ readings available for cities that are not currently quality-checked. The readings are not calibrated, there are often gaps and errors, but there is still an opportunity to increase the coverage of forecast quality-checking.
