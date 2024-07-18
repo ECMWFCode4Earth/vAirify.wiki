@@ -5,11 +5,17 @@ The summary page displays AQI difference 'highlights' covering the time period s
 In the example image we are shown that the maximum difference between the forecasted AQI and measured AQI for Lima was 5 - when the forecast was below the actual produced value.
 In addition the maximum difference and the times they occurred are shown per pollutant. For example the time between 3rd-8th July with the maximum divergence between the PM2.5 forecast and measurements was 03 July, 12:00. For PM10 the maximum divergence was 05 July, 09:00.
 
+The page is automatically ordered by the AQI difference column, starting with the absolute value and then preferring positive differences over negative ones, i.e. the order would be 6, 6, -6, 5, -5, -4, 2 etc
+
+***
+
 **Pollutant difference rules - TODO - This isn't the case yet:**
 
 - Where there are multiple times the data diverges for a particular pollutant with the same overall AQI difference, we will prefer items where the forecast is higher than the measured. I.e if at 12:00 we have forecast 4, measured 6, and at 15:00 we have forecast 6, measured 4, we will display 15:00 values for the pollutant. 
 - Where there is no difference here, the time with the highest overall AQI will be shown. I.e if at 12:00 we have forecast 5, measured 3, and at 15:00 we have forecast 6, measured 4, we will display 15:00 values for the pollutant.
 - Where there is no difference, we will return the earliest time. I.e if at 12:00 we have forecast 6, measured 4, and at 15:00 we have forecast 6, measured 4, we will display 12:00 values for the pollutant.
+
+***
 
 **AQI difference rules - TODO - This isn't the case yet:**
 
@@ -42,5 +48,3 @@ In cases where multiple pollutants have identical differences we will follow sim
 - Where there are multiple pollutants with the same overall AQI difference, we will prefer items where the forecast is higher than the measured. I.e if for PM2.5 we have forecast 4, measured 6, and PM10 we have forecast 6, measured 4, we will display forecast 6, measured 4, difference +2. Effectively we preference a positive difference over a negative difference.
 - Where there is no difference here, the AQI's with the highest overall AQI value will be preferred. I.e if for PM2.5 we have forecast 5, measured 3, and for PM10 we have forecast 6, measured 4, we will display forecast 6, measured 4, difference +2.
 - When there is no further difference it no longer matters, as the displayed value would be the same.
-
-The page is automatically ordered by the AQI difference column, starting with the absolute value and then preferring positive differences over negative ones, i.e. the order would be 6, 6, -6, 5, -5, -4, 2 etc
