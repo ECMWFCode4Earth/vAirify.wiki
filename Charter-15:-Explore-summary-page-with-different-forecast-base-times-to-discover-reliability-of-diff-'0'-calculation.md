@@ -1,5 +1,5 @@
 ### Charter:
-* Exploratory testing: Explore summary page with different forecast base times to discover reliability of diff '0' calculation
+* Explore summary page with different forecast base times to discover reliability of diff '0' calculation
 
 ### Testers:
 * Mike Walker-Rose
