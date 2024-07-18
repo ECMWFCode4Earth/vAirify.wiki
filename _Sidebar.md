@@ -7,6 +7,7 @@
   <br />
 
   * [Product Description](./Product-Description)
+  * [Summary Page Explanation](./Summary-Page-Explanation)
   * [Deployment Guide](./Deployment-Guide)
   * [Iterations](./Iterations)
   * [Working Practices](./Working-Practices)
