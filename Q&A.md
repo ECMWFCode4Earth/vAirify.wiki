@@ -12,3 +12,5 @@ By default, all measuring stations are retrieved
 
 To change the radius of the OpenAq request, open the openaq_dao.py in air-quality-backend/etl/src/in_situ/openaq_dao.py and adjust the radius parameter in the query_params dictionary. 
 There is no radius setting for the forecast request.
+
+
