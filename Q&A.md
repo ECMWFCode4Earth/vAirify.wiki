@@ -1,7 +1,8 @@
 # Q&A
 ## How do I request only one city from API (for debugging)?
- <br> Within the air-quality-backend/api/src/forecast_controller.py change location_name parameter of the get_forecast_data_from_database() function within the get_forecast_data() function.
-<br> Then within the get_averaged() function in air-quality-backend/shared/src/database/in_situ.py, within the match_criteria dictionary add in the key and value "name": <city name> so for example:
+Within the air-quality-backend/api/src/forecast_controller.py change location_name parameter of the get_forecast_data_from_database() function within the get_forecast_data() function.
+<br> 
+Then within the get_averaged() function in air-quality-backend/shared/src/database/in_situ.py, within the match_criteria dictionary add in the key and value "name": <city name> so for example:
 ```
 match_criteria = {
         "name": "London",
