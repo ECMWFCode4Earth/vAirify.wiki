@@ -13,7 +13,7 @@ The page is automatically ordered by the AQI difference column, starting with th
 
 - Where there are multiple times the data diverges for a particular pollutant with the same overall AQI difference, we will prefer items where the forecast is higher than the measured. I.e if at 12:00 we have forecast 4, measured 6, and at 15:00 we have forecast 6, measured 4, we will display 15:00 values for the pollutant. 
 - Where there is no difference here, the time with the highest overall AQI will be shown. I.e if at 12:00 we have forecast 5, measured 3, and at 15:00 we have forecast 6, measured 4, we will display 15:00 values for the pollutant.
-- Where there is no difference, we will return the earliest time. I.e if at 12:00 we have forecast 6, measured 4, and at 15:00 we have forecast 6, measured 4, we will display 12:00 values for the pollutant.
+- Where there is no difference, we will usually return the earliest time. I.e if at 12:00 we have forecast 6, measured 4, and at 15:00 we have forecast 6, measured 4, we will display 12:00 values for the pollutant.
 
 ***
 
