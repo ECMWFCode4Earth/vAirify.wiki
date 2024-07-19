@@ -15,8 +15,10 @@ match_criteria = {
 ```
 Then restart the server, and now it should only be serving the city you selected. This is very useful for debugging. 
 ## How do I add a new location to the database?
-
-Add the ID, city, country, latitude, longitude and timezone to the CAMS_locations_V1.csv file. Then 
+Add the ID, city, country, latitude, longitude and timezone to the vAirify\deployment\database\CAMS_locations_V1.csv file.
+<br> 
+Then change to the vAirify\deployment\database directory then run the command:
+<br>
 python add_cities_to_locations.py <db_url> <db_name>
 
 ## How do I add a new measuring station?
