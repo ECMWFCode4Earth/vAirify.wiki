@@ -1,4 +1,16 @@
 # Q&A
+## How do I request only one city from API (for debugging)?
+Within the air-quality-backend/api/src/forecast_controller.py change location_name parameter of the get_forecast_data_from_database() function within the get_forecast_data() function.
+Then within the get_averaged() function in air-quality-backend/shared/src/database/in_situ.py, within the match_criteria dictionary add in the key and value "name": <city name> so for example:
+match_criteria = {
+        "name": "London",
+        "measurement_date": {
+            "$gte": date_from,
+            "$lte": date_to,
+        },
+        "location_type": location_type.value,
+    }
+Then restart the server, and now it should only be serving the city you selected. This is very useful for debugging. 
 ## How do I add a new location to the database?
 
 Add the ID, city, country, latitude, longitude and timezone to the CAMS_locations_V1.csv file. Then 
