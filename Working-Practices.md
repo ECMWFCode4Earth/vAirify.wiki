@@ -45,3 +45,9 @@ For all software changes:
 For all changes:
 * Peer reviewed
 * Independently reviewed as meeting the acceptance criteria
+
+# Expedited Tickets
+
+Our focus is on finishing tickets before starting new ones, we pull new tickets from the Ready column once we've done everything we can against the in-progress tickets.  (Minimising the number of in-progress tickets helps to reduce context switching).
+
+The exception to this is when we have a ticket of sufficient priority to justify stopping current work partway through, for example to resolve an issue that is preventing users from using vAirify.  These high-priority tickets are marked in GitHub as P0s (via the Priority field of the ticket).  P0s are given priority over anything else and are discussed first during the stand-up regardless of where they are in the workflow.
