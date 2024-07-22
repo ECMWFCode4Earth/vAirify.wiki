@@ -1,4 +1,3 @@
-# Automated Tests
 ## What?
 vAirify has a suite of automated system tests, there is one for the backend API and scripts and another for the UI dashboard.
 
