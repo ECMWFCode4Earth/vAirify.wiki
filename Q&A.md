@@ -23,7 +23,7 @@ python add_cities_to_locations.py <db_url> <db_name>
 
 ## How do I add a new measuring station?
 
-By default, all measuring stations are retrieved
+By default, all measuring stations are retrieved with in a set radius of the city. So any new ones will automatically be fetched
 
 ## How do I increase the radius for including stations?
 
