@@ -7,13 +7,13 @@
   <br />
 
   * [Product Description](./Product-Description)
+  * [User Roles and Goals](./User-Roles-&-Goals)
+  * [Architectural Design](./Architectural-Design)
+  * [Iterations](./Iterations)
+  * [Decision Records](./Decision-Records)
   * [Summary Page Explanation](./Summary-Page-Explanation)
   * [Deployment Guide](./Deployment-Guide)
-  * [Iterations](./Iterations)
   * [Working Practices](./Working-Practices)
-  * [User Roles and Goals](./User-Roles-&-Goals)
-  * [Decision Records](./Decision-Records)
-  * [Architectural Design](./Architectural-Design)
   * [Q&A](./Q&A)
 
   <br />
