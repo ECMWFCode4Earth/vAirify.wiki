@@ -1,0 +1,47 @@
+# Automated Tests
+## What?
+vAirify has a suite of automated system tests, there is one for the backend API and scripts and another for the UI dashboard.
+
+## Why?
+These tests provide a quick and easy way to ensure that the various processes with in vAirify are working as expected. For example, if changes have been made to the UI, run the playwright tests to ensure everything is still running as expected. This allows early detection of anything that may have broken, before it has been deployed. 
+
+## Where?
+There are two suites, they can be found in the following locations
+
+### backend-quality-ui
+There suite for the dashboard can be found in the `system_tests` directory in the `air-quality-ui` directory
+
+### backend-quality-backend
+The suite for the backend elements of vAirify can be found in the `system_tests` directory in `air-quality-backend`
+
+## When?
+These test frameworks should be run when you have finished changing parts of vAirify and before you commit the changes to the main code base. 
+
+## How?
+To run two suites follow the steps below
+
+### backend-quality-ui
+The ui dashboard tests use the `playwright` framework. This is a framework that allows you to automate the UI and assert values and components are correctly displayed.
+
+To run these tests, from the `air-quality-ui` directory run the following command
+
+```
+    npx playwright test
+```
+when the tests have completed a webpage will load to show the results of each test.
+
+If you want to run individual tests from a UI, add the `ui` flag and a UI will load that allow you to select individual tests to run.
+```
+    npx playwright test --ui
+```
+
+### backend-quality-backend
+To run the backend system tests, ensure that the conda environment (the same as required to run the ETL scripts) is activated.
+
+Then from the root directory for the backend (`air-quality-backend`) run the following command in your terminal
+
+```
+    python -m pytest system-tests
+```
+
+The results should be printed in the terminal showing the which tests passed or failed.
