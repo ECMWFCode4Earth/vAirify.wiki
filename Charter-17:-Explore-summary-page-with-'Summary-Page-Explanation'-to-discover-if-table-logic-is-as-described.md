@@ -15,7 +15,6 @@
 * '[Summary Page Explanation](https://github.com/ECMWFCode4Earth/vAirify/wiki/Summary-Page-Explanation)'
 ### Test Approach:
 * Navigate to deployed UI
-* Set up mock data to represent diffs of different sizes
 * Check what is represented in the overall forecast / measured / diff is in line with wiki
 ### Notes
 * 'The page is automatically ordered by the AQI difference column, starting with the absolute value and then preferring positive differences over negative ones, i.e. the order would be 6, 6, -6, 5, -5, -4, 2 etc' ✅ 
