@@ -31,7 +31,13 @@ e.g Asuncion
 * Where there is no difference here, the AQI's with the highest overall AQI value will be preferred
 ![image](https://github.com/user-attachments/assets/bcd6e5df-82d9-454b-9140-790a081377eb)
 ![image](https://github.com/user-attachments/assets/361aaf61-0c98-4b53-80e9-e9940b6466b2)
+* Toggle:
+  * Colour the pollutants that correspond to the maximum difference between forecast and measured overall AQI. I.e. if Overall AQI diff is 3 and pollutant1 has a AQI diff of 3, pollutant2 has a diff of 1, and pollutant3 has a diff of 3, pollutants 1 and 3 are coloured with their corresponding AQI level. AQI values are always highlighted.
+![image](https://github.com/user-attachments/assets/a87f1970-b18f-487c-819b-fda532fcbbc6)
+  * All pollutant value grid cells coloured and AQI values
+![image](https://github.com/user-attachments/assets/e63a7cf7-a8cc-415d-aae8-2bd9ecf867c9)
 
 
 ### Conclusion
 
+* Along side the automation testing checking specific scenarios, I believe this meets the description of the wiki at present
