@@ -44,3 +44,5 @@ Then from the root directory for the backend (`air-quality-backend`) run the fol
 ```
 
 The results should be printed in the terminal showing the which tests passed or failed.
+
+Alternatively, from within PyCharm you can right click on the folder `system_tests` and click 'Run'. You will need to ensure you are using the correct Python interpreter and that the working directory is set to `air-quality-backend`
