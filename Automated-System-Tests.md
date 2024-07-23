@@ -19,7 +19,7 @@ These test frameworks should be run when you have finished changing parts of vAi
 ## How?
 To run two suites follow the steps below:
 
-### backend-quality-ui
+### air-quality-ui
 The ui dashboard tests use the `playwright` framework. This is a framework that allows you to automate the UI and assert values and components are correctly displayed.
 
 To run these tests, from the `air-quality-ui` directory run the following command:
@@ -34,7 +34,7 @@ If you want to run individual tests from a UI, add the `ui` flag and a UI will l
     npx playwright test --ui
 ```
 
-### backend-quality-backend
+### air-quality-backend
 To run the backend system tests, ensure that the conda environment (the same as required to run the ETL scripts) is activated.
 
 Then from the root directory for the backend (`air-quality-backend`) run the following command in your terminal:
