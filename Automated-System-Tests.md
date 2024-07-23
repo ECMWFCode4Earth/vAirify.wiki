@@ -40,7 +40,7 @@ To run the backend system tests, ensure that the conda environment (the same as 
 Then from the root directory for the backend (`air-quality-backend`) run the following command in your terminal:
 
 ```
-    python -m pytest system-tests
+    python -m pytest .\system_tests\
 ```
 
 The results should be printed in the terminal showing the which tests passed or failed.
