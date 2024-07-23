@@ -27,6 +27,12 @@
 e.g Asuncion 
 ![image](https://github.com/user-attachments/assets/22530f7f-e2ad-4f8a-8c35-7d68dd6bb699)
 * Where there are multiple pollutants with the same overall AQI difference, we will prefer items where the forecast is higher than the measured.
+![image](https://github.com/user-attachments/assets/b1efa982-8d12-4723-ad78-39ab70aad853)
+![image](https://github.com/user-attachments/assets/ed6f4353-4eff-4302-94d0-87d9aedc7cd9)
+* Where there is no difference here, the AQI's with the highest overall AQI value will be preferred
+![image](https://github.com/user-attachments/assets/bcd6e5df-82d9-454b-9140-790a081377eb)
+![image](https://github.com/user-attachments/assets/361aaf61-0c98-4b53-80e9-e9940b6466b2)
+
 
 ### Conclusion
 
