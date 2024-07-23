@@ -8,13 +8,8 @@
 * 45 - 90 mins
 ### Scope:
 * This charter is focused on verifying the behaviour of the summary table where multiple pollutants have the same diff
-* The behaviour of the table is now described in a wiki document and we will need to verify:
-  * Where there are multiple times the data diverges for a particular pollutant with the same overall AQI difference, we will prefer items where the forecast is higher than the measured. I.e if at 12:00 we have forecast 4, measured 6, and at 15:00 we have forecast 6, measured 4, we will display 15:00 values for the pollutant.
-  * Where there is no difference here, the time with the highest overall AQI will be shown. I.e if at 12:00 we have forecast 5, measured 3, and at 15:00 we have forecast 6, measured 4, we will display 15:00 values for the pollutant.
-  * Where there is no difference, we will usually return the earliest time. I.e if at 12:00 we have forecast 6, measured 4, and at 15:00 we have forecast 6, measured 4, we will display 12:00 values for the pollutant.
-  * Where there are multiple pollutants with the same overall AQI difference, we will prefer items where the forecast is higher than the measured. I.e if for PM2.5 we have forecast 4, measured 6, and PM10 we have forecast 6, measured 4, we will display forecast 6, measured 4, difference +2. Effectively we preference a positive difference over a negative difference.
-  * Where there is no difference here, the AQI's with the highest overall AQI value will be preferred. I.e if for PM2.5 we have forecast 5, measured 3, and for PM10 we have forecast 6, measured 4, we will display forecast 6, measured 4, difference +2.
-  * When there is no further difference it no longer matters, as the displayed value would be the same.
+* The behaviour of the table is now described in a wiki document and we will need to verify this is adhered to
+* will be able to verify overall aqi behaviour, but not pollutant behaviour visually
 ### References:
 * [deployed UI](http://64.225.143.231/city/summary)
 * '[Summary Page Explanation](https://github.com/ECMWFCode4Earth/vAirify/wiki/Summary-Page-Explanation)'
@@ -23,7 +18,15 @@
 * Set up mock data to represent diffs of different sizes
 * Check what is represented in the overall forecast / measured / diff is in line with wiki
 ### Notes
+* 'The page is automatically ordered by the AQI difference column, starting with the absolute value and then preferring positive differences over negative ones, i.e. the order would be 6, 6, -6, 5, -5, -4, 2 etc' ✅ 
+![image](https://github.com/user-attachments/assets/790ef44b-0e39-413c-8166-fe0337c9296b)
+* The individual AQI values with the highest difference are those shown in the left most columns. These are the overall AQI values (i.e. across all pollutants) where the difference was at it's maximum.
+![image](https://github.com/user-attachments/assets/f70cacec-0f7e-4bca-8085-7997978e0260)
+![image](https://github.com/user-attachments/assets/293fec54-1060-429a-980e-2cfaba4fec9f)
+* The difference is dictated by the forecast AQI minus the measured AQI. If the measured is higher than the forecast AQI we have a negative difference.
+e.g Asuncion 
+![image](https://github.com/user-attachments/assets/22530f7f-e2ad-4f8a-8c35-7d68dd6bb699)
+* Where there are multiple pollutants with the same overall AQI difference, we will prefer items where the forecast is higher than the measured.
 
 ### Conclusion
-Cutting test short after 25 minutes, satisfied this bug is fixed
 
