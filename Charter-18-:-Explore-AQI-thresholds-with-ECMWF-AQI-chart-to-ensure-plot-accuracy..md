@@ -1,6 +1,7 @@
 ### Charter
 Explore AQI thresholds with ECMWF AQI chart to ensure plot accuracy. 
-### Testers: Maxwell Nyamunda
+### Testers:
+ Maxwell Nyamunda
 
 ### Date:
 
