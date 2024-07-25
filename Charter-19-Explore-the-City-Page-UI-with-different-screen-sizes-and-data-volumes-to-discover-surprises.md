@@ -11,7 +11,7 @@ Duration:
   -  45 mins
 
 Scope:
-  -  Explore the Single City page
+  -  City page UI/ AQI and Pollutant graphs/charts
 
 References:
   - E-charts
