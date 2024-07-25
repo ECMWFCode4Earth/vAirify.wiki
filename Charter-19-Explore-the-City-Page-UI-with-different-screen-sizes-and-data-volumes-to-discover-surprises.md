@@ -20,7 +20,7 @@
 
   - Explore the Single City page, check that the graphs are viewable in multiple screen sizes.
 
-# Notes
+# Notes:
 # PC monitors
 Using Firefox's device emulator, I created a custom pc monitor device and have tested the most common resolutions:
 ## 1. 1920×1080 - works fine
@@ -53,6 +53,14 @@ Bar is present and works
 ## 10. 3840×2160 (4K UHD)
 ![image](https://github.com/user-attachments/assets/05b98e9a-737f-46fa-b496-d9af6a75810c)
 **Might be worth centring the graphs**
-
+# Laptop monitors:
+## Laptop with HiDPI screen
+![image](https://github.com/user-attachments/assets/c84f6d18-9d55-4a29-9074-144f49c63c5d)
+Seems to function fine
+## Laptop with MDPI screen
+![image](https://github.com/user-attachments/assets/8bf67b74-cdab-4636-bcfa-0ba71e62892c)
+## Laptop with touch screen
+![image](https://github.com/user-attachments/assets/a39b83a1-6f51-4528-bca5-18c4561bcc14)
+The scroll bar was hard to select, but that could just be because the simulated touch is poor
 # Conclusion
 
