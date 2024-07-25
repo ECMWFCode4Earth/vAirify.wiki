@@ -1,26 +1,27 @@
-Charter:
+# Charter:
    - Verify that despite screen size, user is able to scroll each element into view
 
-Testers:
+# Testers:
    - Benjamin Ell-Jones
 
-Date:
+# Date:
   - 25/07/2024
 
-Duration:
+# Duration:
   -  45 mins
 
-Scope:
+# Scope:
   -  City page UI/ AQI and Pollutant graphs/charts
 
-References:
+# References:
   - E-charts
 
-Test Approach:
+# Test Approach:
 
   - Explore the Single City page, check that the graphs are viewable in multiple screen sizes.
 
-Notes
+# Notes
+# PC monitors
 Using Firefox's device emulator, I created a custom pc monitor device and have tested the most common resolutions:
 ## 1. 1920×1080 - works fine
 ![image](https://github.com/user-attachments/assets/bcd4c6d2-2d7d-4b5d-adbd-e9ca2845e0b4)
