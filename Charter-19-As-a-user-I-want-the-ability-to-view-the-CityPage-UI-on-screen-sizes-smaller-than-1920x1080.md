@@ -11,7 +11,7 @@ Duration:
   -  45 mins
 
 Scope:
-  -  Performance of API with different amounts of data to return
+  -  Explore the Single City page
 
 References:
   - E-charts
