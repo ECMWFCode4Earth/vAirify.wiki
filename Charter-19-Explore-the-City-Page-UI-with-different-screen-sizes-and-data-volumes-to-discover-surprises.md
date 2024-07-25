@@ -66,5 +66,6 @@ The scroll bar was hard to select, but that could just be because the simulated 
 ![image](https://github.com/user-attachments/assets/c76585cf-4779-4fce-a9ac-6145388e8393)
 ![image](https://github.com/user-attachments/assets/096cd1c7-5a68-495b-8840-c910daefa41e)
 
+Tested all on Firefox
 # Conclusion
 Tested multiple resolutions, it might be worth sorting the centring on the greater resolutions like, 2560×1440 and 3840×2160. The scroll bar however seems to function fine.
