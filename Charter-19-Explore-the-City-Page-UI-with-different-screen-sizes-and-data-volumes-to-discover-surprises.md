@@ -63,4 +63,4 @@ Seems to function fine
 ![image](https://github.com/user-attachments/assets/a39b83a1-6f51-4528-bca5-18c4561bcc14)
 The scroll bar was hard to select, but that could just be because the simulated touch is poor
 # Conclusion
-Tested multiple resolutions it might be worth sorting the centring on the greater resolutions like, 2560×1440 and 3840×2160
+Tested multiple resolutions, it might be worth sorting the centring on the greater resolutions like, 2560×1440 and 3840×2160. The scroll bar however seems to function fine.
