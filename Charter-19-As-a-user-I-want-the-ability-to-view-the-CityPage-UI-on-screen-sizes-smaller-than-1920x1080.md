@@ -1,5 +1,5 @@
 Charter:
-   - Verify that Despite screen size, user is able to scroll each element into view
+   - Verify that despite screen size, user is able to scroll each element into view
 
 Testers:
    - Benjamin Ell-Jones
