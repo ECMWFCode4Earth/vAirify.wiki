@@ -49,6 +49,7 @@
   * [Charter 9](./Charter-9:-Explore-Summary-In-Situ-API-with-creative-parameters-and-headers-to-discover-surprises)
   * [Charter 10](./Charter-10:-Explore-seeding-mongoDB-documents-to-discover-surprises-when-API-retrieves-documents.)
   * [Charter 11](./Charter-11:-Explore-GET--air‐pollutant-measurements-In-Situ-API-with-creative-parameters-and-headers-to-discover-surprises)
+  * [Charter 12](https://github.com/ECMWFCode4Earth/vAirify/wiki/Charter-12:-Explore-e%E2%80%90chart-graph-with-mongoDB-to-validate-plot-accuracy)
   * [Manual testing of interpolating surface temperature and pressure values from CAMS data to use in converting OpenAQ ppm to µg m³](https://github.com/ECMWFCode4Earth/vAirify/wiki/Manual-testing-of-interpolating-surface-temperature-and-pressure-values-from-CAMS-data-to-use-in-converting-OpenAQ-ppm-to-%C2%B5g-m%C2%B3)
 
   <br />
