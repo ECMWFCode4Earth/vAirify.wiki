@@ -39,6 +39,7 @@
 
   * [Test Strategy](./Vairify-Test-Strategy-1.1)
   * [Test Basics](./Automated-System-Tests)
+  * Automated System Tests](./Automated-System-Tests)
   * [Charter 1](./Charter-1:-Explore-forecast-database-with-reference-to-latest-air-quality-forecasts-for-the-list-of-the-CNN-cities-to-discover-if-pollutant-values-are-correct-for-given-cities.)
   * [Charter 2](./Charter-2:-Explore-backend-performance-to-discover-surprises)
   * [Charter 3](./Charter-3:-Explore-retrieved-forecast-range-using-different-cities-to-discover-if-range-is-implemented-correctly)
@@ -49,7 +50,14 @@
   * [Charter 9](./Charter-9:-Explore-Summary-In-Situ-API-with-creative-parameters-and-headers-to-discover-surprises)
   * [Charter 10](./Charter-10:-Explore-seeding-mongoDB-documents-to-discover-surprises-when-API-retrieves-documents.)
   * [Charter 11](./Charter-11:-Explore-GET--air‐pollutant-measurements-In-Situ-API-with-creative-parameters-and-headers-to-discover-surprises)
-  * [Charter 12](https://github.com/ECMWFCode4Earth/vAirify/wiki/Charter-12:-Explore-e%E2%80%90chart-graph-with-mongoDB-to-validate-plot-accuracy)
+  * [Charter 12](./Charter-12:-Explore-e%E2%80%90chart-graph-with-mongoDB-to-validate-plot-accuracy)
+  * [Charter 13](./Charter-13:-Explore-UI-after-data-outage-to-verify-display)
+  * [Charter 14](./Charter-14:-Explore-city-page-address-to-find-surprises.)
+  * [Charter 15](./Charter-15:-Explore-summary-page-with-different-forecast-base-times-to-discover-reliability-of-diff-'0'-calculation)
+  * [Charter 16](./Charter-16:-Explore-city-page-charts-with-mocked-data-to-ensure-accuracy)
+  * [Charter 17](./Charter-17:-Explore-summary-page-with-'Summary-Page-Explanation'-to-discover-if-table-logic-is-as-described)
+  * [Charter 18](./Charter-18-:-Explore-AQI-thresholds-with-ECMWF-AQI-chart-to-ensure-plot-accuracy.)
+  * [Charter 19](./Charter-19-Explore-the-City-Page-UI-with-different-screen-sizes-and-data-volumes-to-discover-surprises)
   * [Manual testing of interpolating surface temperature and pressure values from CAMS data to use in converting OpenAQ ppm to µg m³](https://github.com/ECMWFCode4Earth/vAirify/wiki/Manual-testing-of-interpolating-surface-temperature-and-pressure-values-from-CAMS-data-to-use-in-converting-OpenAQ-ppm-to-%C2%B5g-m%C2%B3)
 
   <br />
