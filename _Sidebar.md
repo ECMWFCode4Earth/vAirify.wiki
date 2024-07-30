@@ -57,6 +57,7 @@
   * [Charter 17](./Charter-17:-Explore-summary-page-with-'Summary-Page-Explanation'-to-discover-if-table-logic-is-as-described)
   * [Charter 18](./Charter-18-:-Explore-AQI-thresholds-with-ECMWF-AQI-chart-to-ensure-plot-accuracy.)
   * [Charter 19](./Charter-19-Explore-the-City-Page-UI-with-different-screen-sizes-and-data-volumes-to-discover-surprises)
+  * [Charter 20](./Charter-20:-Explore-the-City-and-Summary-page-with-the-datepicker-to-discover-surprises)
   * [Manual testing of interpolating surface temperature and pressure values from CAMS data to use in converting OpenAQ ppm to µg m³](https://github.com/ECMWFCode4Earth/vAirify/wiki/Manual-testing-of-interpolating-surface-temperature-and-pressure-values-from-CAMS-data-to-use-in-converting-OpenAQ-ppm-to-%C2%B5g-m%C2%B3)
 
   <br />
