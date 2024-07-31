@@ -24,4 +24,12 @@
   - Different browsers
 
 # Notes:
-* TODO
+* In Chrome tried a number of different times and all the zooms and x-axes matched for the graphs
+
+![image](https://github.com/user-attachments/assets/690620a5-7a36-411a-9365-b9334bd0dd78)
+
+* Lines and graph all appeared as expected
+* Tried on firefox - everything appeared as expected
+
+# Conclusion:
+* Looks good
