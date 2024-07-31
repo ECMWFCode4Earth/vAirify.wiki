@@ -30,6 +30,7 @@
 
 * Lines and graph all appeared as expected
 * Tried on firefox - everything appeared as expected
+* Values represented on the graph appear to be consistent with the other graphs
 
 # Conclusion:
 * Looks good
