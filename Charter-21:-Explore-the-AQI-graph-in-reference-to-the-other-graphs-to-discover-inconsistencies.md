@@ -8,7 +8,7 @@
   - 31/07/2024
 
 # Duration:
-  -  ??
+  -  15 mins
 
 # Scope:
   -  City page AQI graph
