@@ -9,10 +9,13 @@ Snapshot testing has mainly been used on echart elements with mocked data. So th
 
 ![image](https://github.com/user-attachments/assets/048e5ef0-d657-4873-a69a-393441708235)
 
+Method to wait for all network activity to cease, before taking a screenshot. 
 
 ![image](https://github.com/user-attachments/assets/6b83dbcb-df5a-4370-a154-92591effe828)
 
-Here is a simple test which is asserting that once all the user flows have been executed such as setting the `base_date` the final UI should look like so:
+Example of snapshot method called in test.
+
+Above is a simple test which is asserting that once all the user flows have been executed such as setting the `base_date` the final UI should look like so:
 
 ![image](https://github.com/user-attachments/assets/41dc563b-c7ce-449f-8604-ff61d0208759)
 
