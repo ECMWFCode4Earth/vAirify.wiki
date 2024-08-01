@@ -45,6 +45,10 @@ For example I have a test called "Epic Test" of which i am now satisfied with th
 
 This is done as each browser acts differently. One common difference is how Webkit (Safari) will have a snapshot that is 2x the size of Chromium and Firefox dimension wise. This is due to how browsers and viewports may have different [device pixel ratios](https://www.oxyplug.com/optimization/device-pixel-ratio/)
 
+## Maintenance
+Let's say we now expect a certain element to look different. Simply delete any outdated images and rerun the `npx playwright test` with optional parameters such as filename or test name. Once satisfied with the new image rerun the same command with the `--update-snapshots` flag
+
 ## Notes
 Note that upon taking a snapshot it will be added to a new directory named after the related .spec.ts file. 
+
 ![image](https://github.com/user-attachments/assets/1d6df58c-8c85-4d47-8805-d7cc0ee0e382)
