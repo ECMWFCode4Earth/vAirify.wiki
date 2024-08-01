@@ -10,7 +10,7 @@
   -  30 mins
 
 # Scope:
-  -  City page AQI and Measuremnet graphs
+  -  City page AQI and Measurement graphs
 
 # Test Approach:
 
