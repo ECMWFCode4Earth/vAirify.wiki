@@ -30,3 +30,13 @@ Since the test cannot find an image to compare against, it will add the image th
 3. Now update and tweak any tests until the actual image provided satisfies requirements. This will be your _golden image_ which is basically just your expected image. Once satisfied with that image use the `--update-snapshots` flag which will then set that image in your codebase as the comparison snapshot.
 
 For example I have a test called "Epic Test" of which i am now satisfied with the comparison image. I can enter `npx playwight test -g "Epic Test" --update-snapshots` which will now set that image as the golden standard for specifically that test.
+
+4. Since we currently have playwright working across 3 browsers (Chromium, Firefox, Webkit) then playwright will create 3 golden images each corresponding to a browser:
+
+![image](https://github.com/user-attachments/assets/9f7deb0d-afd8-441c-a459-cd64bc67c8ac)
+
+This is done as each browser acts differently. One common difference is how Webkit (Safari) will have a snapshot that is 2x the size of Chromium and Firefox dimension wise. This is due to how browsers and viewports may have different [device pixel ratios](https://www.oxyplug.com/optimization/device-pixel-ratio/)
+
+## Notes
+Note that upon taking a snapshot it will be added to a new directory named after the related .spec.ts file. 
+![image](https://github.com/user-attachments/assets/1d6df58c-8c85-4d47-8805-d7cc0ee0e382)
