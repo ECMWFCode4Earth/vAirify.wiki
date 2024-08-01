@@ -5,6 +5,11 @@ Some items are difficult to assert specific statements on. For example we could 
 Hence with by using snapshots it gives an extra layer of confidence that the software is acting as it should.
 Snapshot testing has mainly been used on echart elements with mocked data. So the graph will always look the same and we can catch any functional regressions.
 
+## Functionality
+
+![image](https://github.com/user-attachments/assets/048e5ef0-d657-4873-a69a-393441708235)
+
+
 ![image](https://github.com/user-attachments/assets/6b83dbcb-df5a-4370-a154-92591effe828)
 
 Here is a simple test which is asserting that once all the user flows have been executed such as setting the `base_date` the final UI should look like so:
