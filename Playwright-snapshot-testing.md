@@ -29,4 +29,4 @@ Since the test cannot find an image to compare against, it will add the image th
 
 3. Now update and tweak any tests until the actual image provided satisfies requirements. This will be your _golden image_ which is basically just your expected image. Once satisfied with that image use the `--update-snapshots` flag which will then set that image in your codebase as the comparison snapshot.
 
-For example I have a test called "Epic Test" of which i am now satisfied with the comparison image. I can enter `npx playwight test -g "Epic Test" --update-snapshots` 
+For example I have a test called "Epic Test" of which i am now satisfied with the comparison image. I can enter `npx playwight test -g "Epic Test" --update-snapshots` which will now set that image as the golden standard for specifically that test.
