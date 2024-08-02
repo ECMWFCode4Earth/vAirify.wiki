@@ -49,15 +49,15 @@
   <summary>Manual Test Charters</summary>
   <br />
 
-  * [Charter 1](./Charter-1:-Explore-forecast-database-with-reference-to-latest-air-quality-forecasts-for-the-list-of-the-CNN-cities-to-discover-if-pollutant-values-are-correct-for-given-cities.)
-  * [Charter 2](./Charter-2:-Explore-backend-performance-to-discover-surprises)
-  * [Charter 3](./Charter-3:-Explore-retrieved-forecast-range-using-different-cities-to-discover-if-range-is-implemented-correctly)
+  * [Charter 1 - Explore Forecast Database](./Charter-1:-Explore-forecast-database-with-reference-to-latest-air-quality-forecasts-for-the-list-of-the-CNN-cities-to-discover-if-pollutant-values-are-correct-for-given-cities.)
+  * [Charter 2 - Explore Backend Performance](./Charter-2:-Explore-backend-performance-to-discover-surprises)
+  * [Charter 3 - Explore Retrieved Forecast Range](./Charter-3:-Explore-retrieved-forecast-range-using-different-cities-to-discover-if-range-is-implemented-correctly)
   * [Charter 4](./Charter-4:-source,-entity,-sensor_type-exploration)
-  * [Charter 5](./Charter-5:-Explore-the-in-situ-database-in-conjunction-with-Postman-to-discover-if-the-correct-data-is-being-filtered-based-on-units)
-  * [Charter 7](./Charter-7:-Explore-forecast-data-API-with-different-inputs-to-discover-input-validity)
-  * [Charter 8](./Charter-8:-Explore-forecast-data-API-using-different-sized-databases-to-discover-performance-and-accuracy)
-  * [Charter 9](./Charter-9:-Explore-Summary-In-Situ-API-with-creative-parameters-and-headers-to-discover-surprises)
-  * [Charter 10](./Charter-10:-Explore-seeding-mongoDB-documents-to-discover-surprises-when-API-retrieves-documents.)
+  * [Charter 5 - Explore In-Situ Database](./Charter-5:-Explore-the-in-situ-database-in-conjunction-with-Postman-to-discover-if-the-correct-data-is-being-filtered-based-on-units)
+  * [Charter 7 - Explore Forecast Data API](./Charter-7:-Explore-forecast-data-API-with-different-inputs-to-discover-input-validity)
+  * [Charter 8 - Explore Forecast Data API](./Charter-8:-Explore-forecast-data-API-using-different-sized-databases-to-discover-performance-and-accuracy)
+  * [Charter 9 - Explore Summary In-Situ API](./Charter-9:-Explore-Summary-In-Situ-API-with-creative-parameters-and-headers-to-discover-surprises)
+  * [Charter 10 - Explore Seeding Mongo DB](./Charter-10:-Explore-seeding-mongoDB-documents-to-discover-surprises-when-API-retrieves-documents.)
   * [Charter 11](./Charter-11:-Explore-GET--air‐pollutant-measurements-In-Situ-API-with-creative-parameters-and-headers-to-discover-surprises)
   * [Charter 12](./Charter-12:-Explore-e%E2%80%90chart-graph-with-mongoDB-to-validate-plot-accuracy)
   * [Charter 13](./Charter-13:-Explore-UI-after-data-outage-to-verify-display)
