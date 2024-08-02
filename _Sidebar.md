@@ -8,8 +8,6 @@
 
   * [Product Description](./Product-Description)
   * [User Roles and Goals](./User-Roles-&-Goals)
-  * [Playwright UI E2E Testing](./Playwright-UI-e2e-testing)
-  * [Playwright Snapshot Testing](./Playwright-snapshot-testing)
   * [Architectural Design](./Architectural-Design)
   * [Iterations](./Iterations)
   * [Decision Records](./Decision-Records)
@@ -41,6 +39,8 @@
 
   * [Test Strategy](./Vairify-Test-Strategy-1.1)
   * [Test Basics](./Automated-System-Tests)
+  * [Playwright UI E2E Testing](./Playwright-UI-e2e-testing)
+  * [Playwright Snapshot Testing](./Playwright-snapshot-testing)
   * [Charter 1](./Charter-1:-Explore-forecast-database-with-reference-to-latest-air-quality-forecasts-for-the-list-of-the-CNN-cities-to-discover-if-pollutant-values-are-correct-for-given-cities.)
   * [Charter 2](./Charter-2:-Explore-backend-performance-to-discover-surprises)
   * [Charter 3](./Charter-3:-Explore-retrieved-forecast-range-using-different-cities-to-discover-if-range-is-implemented-correctly)
