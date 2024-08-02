@@ -8,6 +8,8 @@
 
   * [Product Description](./Product-Description)
   * [User Roles and Goals](./User-Roles-&-Goals)
+  * [Playwright UI E2E Testing](./Playwright-UI-e2e-testing)
+  * [Playwright Snapshot Testing](./Playwright-snapshot-testing)
   * [Architectural Design](./Architectural-Design)
   * [Iterations](./Iterations)
   * [Decision Records](./Decision-Records)
