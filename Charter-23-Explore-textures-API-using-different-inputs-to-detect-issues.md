@@ -1,5 +1,5 @@
 # Charter:
-   - Explore textures API using different inputs
+   - Explore textures API using different inputs to detect issues
 
 # Testers:
    - Benjamin Ell-Jones
