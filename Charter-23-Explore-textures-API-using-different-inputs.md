@@ -1,5 +1,5 @@
 # Charter:
-   - 
+   - Explore textures API using different inputs
 
 # Testers:
    - Benjamin Ell-Jones
@@ -11,10 +11,11 @@
   -  45 mins
 
 # Scope:
-  - 
+  - Test Textures API with postman 
 
 # References:
-  - 
+  - Postman
+  - Textures API 
 
 # Test Approach:
 
