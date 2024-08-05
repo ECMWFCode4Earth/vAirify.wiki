@@ -45,3 +45,7 @@ Tested to see if removing base_time caused and error
 
 ![image](https://github.com/user-attachments/assets/ece612cc-39ad-48de-bebe-e3be9974a2a6)
 Provided empty date, returned error
+
+![image](https://github.com/user-attachments/assets/35b88198-1162-43ad-a323-e7c32c2834aa)
+Check to see if it errors if given a non leap year date. It does not give an error, it just returns no data (no data like this in database during test it probably should error before then).
+
