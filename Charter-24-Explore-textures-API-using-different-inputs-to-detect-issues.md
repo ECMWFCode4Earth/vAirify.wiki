@@ -55,3 +55,6 @@ Does seem to expect a specific date format and does not work with any other.
 ![image](https://github.com/user-attachments/assets/b1f1d9cb-cb1e-4b85-99e1-6d121dc101ca)
 Checked to see if using Z instead of +00:00 works, it does.
 
+![image](https://github.com/user-attachments/assets/fc145b3c-6c42-4b71-b2d9-ea4ce1b47864)
+Sent date to api as a string, does not work, as expected
+
