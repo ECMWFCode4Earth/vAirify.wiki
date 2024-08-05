@@ -51,3 +51,7 @@ Check to see if it errors if given a non leap year date. It does not give an err
 
 ![image](https://github.com/user-attachments/assets/1c7f6a28-0ec3-4aca-b837-c285b11ef348)
 Does seem to expect a specific date format and does not work with any other.
+
+![image](https://github.com/user-attachments/assets/b1f1d9cb-cb1e-4b85-99e1-6d121dc101ca)
+Checked to see if using Z instead of +00:00 works, it does.
+
