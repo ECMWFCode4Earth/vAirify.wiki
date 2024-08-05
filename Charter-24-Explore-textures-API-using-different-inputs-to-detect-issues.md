@@ -35,5 +35,5 @@ Seeded database with leap day date to check that is still returned that bit of d
 ![image](https://github.com/user-attachments/assets/ed8b0e3a-5b79-4a56-8216-aa9c4493ec46)
 Tried a few always invalid days, they returned 404 rather than an error. Maybe we should disallow these?
 
-![image](https://github.com/user-attachments/assets/6ebf2279-24b0-43df-a752-1ea0bd1edf1b)
-Seems to work
+![image](https://github.com/user-attachments/assets/a063514b-6e6f-42ae-8634-479c7e63dafe)
+Seems to work fine for September 31st however
