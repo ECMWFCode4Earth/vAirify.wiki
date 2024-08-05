@@ -47,7 +47,7 @@ Tested to see if removing base_time caused and error
 Provided empty date, returned error
 
 ![image](https://github.com/user-attachments/assets/35b88198-1162-43ad-a323-e7c32c2834aa)
-Check to see if it errors if given a non leap year date. It does not give an error, it just returns no data (no data like this in database during test it probably should error before then).
+Checked to see if it errors if given a non leap year date. It does not give an error, it just returns no data (no data like this in database during test it probably should error before then).
 
 ![image](https://github.com/user-attachments/assets/1c7f6a28-0ec3-4aca-b837-c285b11ef348)
 Does seem to expect a specific date format and does not work with any other.
@@ -58,3 +58,7 @@ Checked to see if using Z instead of +00:00 works, it does.
 ![image](https://github.com/user-attachments/assets/fc145b3c-6c42-4b71-b2d9-ea4ce1b47864)
 Sent date to api as a string, does not work, as expected
 
+# Conclusion 
+Seems to be fine, for the most part however, there are a few things to note, these may or may not require action:
+- Checked to see if it errors if given a non leap year date. It does not give an error, it just returns no data (no data like this in database during test it probably should error before then).
+- Tried a few always invalid days, they returned 404 rather than an error. Maybe we should disallow these? Seems to work fine for September 31st however, we get an error as we would expect.
