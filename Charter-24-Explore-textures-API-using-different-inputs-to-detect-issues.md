@@ -23,3 +23,17 @@
   - Use Postman to test a variety of parameters
   - Turn off db container and trying to make a request to see if a 500 error code is returned
 # Notes:
+![image](https://github.com/user-attachments/assets/59a027d4-8d6c-4c6b-8383-65d4ebec60f3)
+![image](https://github.com/user-attachments/assets/67e037ea-6f83-4f89-953c-035486a0931a)
+![image](https://github.com/user-attachments/assets/ec4911b2-2d07-4dcf-9975-ee70d6452726)
+
+Tried putting spaces in different places for example, before date, after date, throughout the date etc
+
+![image](https://github.com/user-attachments/assets/fdc4e2b3-fd0a-403e-904b-a82bd5acbb88)
+Seeded database with leap day date to check that is still returned that bit of data
+
+![image](https://github.com/user-attachments/assets/ed8b0e3a-5b79-4a56-8216-aa9c4493ec46)
+Tried a few always invalid days, they returned 404 rather than an error. Maybe we should disallow these?
+
+![image](https://github.com/user-attachments/assets/6ebf2279-24b0-43df-a752-1ea0bd1edf1b)
+Seems to work
