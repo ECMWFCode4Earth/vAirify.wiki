@@ -37,3 +37,11 @@ Seeded database with leap day date to check that is still returned that bit of d
 ![image](https://github.com/user-attachments/assets/a063514b-6e6f-42ae-8634-479c7e63dafe)
 Tried a few always invalid days, they returned 404 rather than an error. Maybe we should disallow these? Seems to work fine for September 31st however
 
+![image](https://github.com/user-attachments/assets/576782eb-1d9e-48e2-bfaf-5dad1329a3b3)
+Does seem to reject completely, outlandishly invalid date numbers
+
+![image](https://github.com/user-attachments/assets/062e30e1-4f49-4c42-baa3-7531d1bbd02e)
+Tested to see if removing base_time caused and error
+
+![image](https://github.com/user-attachments/assets/ece612cc-39ad-48de-bebe-e3be9974a2a6)
+Provided empty date, returned error
