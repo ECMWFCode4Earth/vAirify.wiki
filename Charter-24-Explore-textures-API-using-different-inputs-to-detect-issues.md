@@ -33,7 +33,7 @@ Tried putting spaces in different places for example, before date, after date, t
 Seeded database with leap day date to check that is still returned that bit of data
 
 ![image](https://github.com/user-attachments/assets/ed8b0e3a-5b79-4a56-8216-aa9c4493ec46)
-Tried a few always invalid days, they returned 404 rather than an error. Maybe we should disallow these?
-
+![image](https://github.com/user-attachments/assets/b400f0ac-2988-43ea-a3a3-af718b3c6856)
 ![image](https://github.com/user-attachments/assets/a063514b-6e6f-42ae-8634-479c7e63dafe)
-Seems to work fine for September 31st however
+Tried a few always invalid days, they returned 404 rather than an error. Maybe we should disallow these? Seems to work fine for September 31st however
+
