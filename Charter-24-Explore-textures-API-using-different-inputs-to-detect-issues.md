@@ -20,5 +20,6 @@
   - Ministry of Testing [Test Heuristics Cheat Sheet](https://www.ministryoftesting.com/articles/test-heuristics-cheat-sheet)
 
 # Test Approach:
-
+  - Use Postman to test a variety of parameters
+  - Turn off db container and trying to make a request to see if a 500 error code is returned
 # Notes:
