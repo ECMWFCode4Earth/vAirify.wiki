@@ -58,6 +58,8 @@ Checked to see if using Z instead of +00:00 works, it does.
 ![image](https://github.com/user-attachments/assets/fc145b3c-6c42-4b71-b2d9-ea4ce1b47864)
 Sent date to api as a string, does not work, as expected
 
+Tried to disable the database and get a 500 error from the api, however this did not seem to work as postman request would not timeout and give any error, it would just keep going.
+
 # Conclusion 
 Seems to be fine, for the most part however, there are a few things to note, these may or may not require action:
 - Checked to see if it errors if given a non leap year date. It does not give an error, it just returns no data (no data like this in database during test it probably should error before then).
