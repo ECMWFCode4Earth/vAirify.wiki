@@ -71,6 +71,8 @@
   * [Charter 21](./Charter-21:-Explore-the-AQI-graph-in-reference-to-the-other-graphs-to-discover-inconsistencies)
   * [Charter 22](./Charter-22:-Explore-high-measurement-values)
   * [Charter 23](./Charter-23-:-Manual-testing-of-interpolating-surface-temperature-and-pressure-values-from-CAMS-data-to-use-in-converting-OpenAQ-ppm-to-µg-m³)
+  * [Charter 24](./Charter-24-Explore-textures-API-using-different-inputs-to-detect-issues)
+  * [Charter 25](./Charter-25:-Line-Colours)
 
   <br />
 </details>
