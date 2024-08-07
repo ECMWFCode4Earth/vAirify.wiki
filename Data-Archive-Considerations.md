@@ -25,7 +25,7 @@ According to Mongo the storage size of these databases was:
 
 This translates to roughly 3.7 MB a day.
 
-In addition we have the data textures. On my local machine these took up 221 MB overall, which relate to roughly 22.1 MB a day
+In addition we have the data textures. On my local machine these took up 221 MB overall, or 22.1 MB a day
 
 Combining these equates to a very rough estimate of 25.8 MB added daily by our processes.
 
