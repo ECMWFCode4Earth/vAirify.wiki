@@ -29,3 +29,11 @@ First ran with params:
 Deleted some data with {"forecast_base_time": ISODate('2024-06-03T12:00:00.000+00:00')}
 ![image](https://github.com/user-attachments/assets/a7fc99bd-3110-4712-8cd2-24bc9c4fa069)
 Recovered data by running again
+![image](https://github.com/user-attachments/assets/685b3ecd-6d9a-4a7d-af96-8bc0ed35f079)
+
+Trying with half day:
+![image](https://github.com/user-attachments/assets/091baae0-96b1-47e3-bb6d-2d8ac9e51319)
+Not supported
+
+Running without FORECAST_RETRIEVAL_PERIOD:
+
