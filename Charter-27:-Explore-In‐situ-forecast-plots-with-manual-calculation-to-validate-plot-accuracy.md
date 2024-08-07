@@ -18,6 +18,6 @@
 
 # Test Approach:
 - View a city and manually average all the points in one time bucket. Check that only the highest pollutant AQI average is used and plotted on the graph.
-# Notes:
+# Notes: tested on Budapest 04/08/2024 00:00
 
-# Conclusion: 
+# Conclusion: in situ AQI is displayed correctly when compared to pollutant points at each time bucket.
