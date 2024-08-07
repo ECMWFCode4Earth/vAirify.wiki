@@ -6,6 +6,9 @@ The forecast ETL runs twice a day. The In-Situ data ETL runs once an hour.
 
 Having run both the forecast and In-Situ ETL processes over three days I had the below storage in the database:
 
-| date | storage |
-| 04/08/2024 | |
-| 04/08/2024 | |
+
+| Date       | Storage  |
+| :----------| :------: |
+| 04/08/2024 |          |
+| 05/08/2024 |          |
+| 06/08/2024 |          |
