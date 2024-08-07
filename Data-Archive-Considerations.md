@@ -4,7 +4,7 @@ As the vAirify platform continues to gather data with daily runs of the ETL proc
 
 The forecast ETL runs twice a day. The In-Situ data ETL runs once an hour.
 
-Having run both the forecast and In-Situ ETL processes over three days I had the below storage in the database:
+Having run both the forecast and In-Situ ETL processes over three days I had the below stored in my local database:
 
 
 | Date    | Forecast documents | In Situ documents | Data Textures documents |
