@@ -24,6 +24,7 @@ According to Mongo the storage size of these databases was:
 | DB data_textures | 28.67 kB |
 
 ![image](https://github.com/user-attachments/assets/2476005b-7ce0-4c98-8b25-572abb94eb2b)
+
 (Image for DB of data_textures table not shown)
 
 This translates to roughly 3.7 MB a day.
