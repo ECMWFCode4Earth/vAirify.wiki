@@ -31,6 +31,6 @@ In addition we have the data textures. On my local machine these took up 221 MB 
 
 Combining these equates to a very rough estimate of 25.8 MB added daily by our processes.
 
-Given the Linux box is 200 GB in size, if we were (very) cautious we could allow 100 GB to the data storage, which would take (100 * 1000) / 25.8 = 3,876 days, or just over 10.5 years to fill.
+Given the Linux box is 200 GB in size, if we were (very) cautious we could allocate 100 GB to the data storage, which would take (100 * 1000) / 25.8 = 3,876 days, or just over 10.5 years to fill.
 
 It should be noted that these calculations are VERY high level and rough.
