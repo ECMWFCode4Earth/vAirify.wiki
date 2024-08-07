@@ -21,3 +21,11 @@
   - Use the script and MongoDB to check if this functionality works
   - Test different input parameters such as adjusting FORECAST_RETRIEVAL_PERIOD to be a half day etc. 
 # Notes:
+First ran with params:
+"FORECAST_BASE_TIME": "2024-6-4 00",
+"STORE_GRIB_FILES": "True",
+"FORECAST_RETRIEVAL_PERIOD": "1"
+![image](https://github.com/user-attachments/assets/d0f70fff-09c9-4394-a9f2-771cd5750f21)
+Deleted some data with {"forecast_base_time": ISODate('2024-06-03T12:00:00.000+00:00')}
+![image](https://github.com/user-attachments/assets/a7fc99bd-3110-4712-8cd2-24bc9c4fa069)
+Recovered data by running again
