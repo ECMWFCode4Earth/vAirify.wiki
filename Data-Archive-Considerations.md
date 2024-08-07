@@ -19,15 +19,16 @@ According to Mongo the storage size of these databases was:
 
 | Database      | Size     |
 |:-------------:|:--------:|
-| forecast_data | 5.39 MB  |
-| in_situ_data  | 12.88 MB |
-| data_textures | 28.67 kB |
+| DB forecast_data | 5.39 MB  |
+| DB in_situ_data  | 12.88 MB |
+| DB data_textures | 28.67 kB |
 
 ![image](https://github.com/user-attachments/assets/2476005b-7ce0-4c98-8b25-572abb94eb2b)
+(Image for DB of data_textures table not shown)
 
 This translates to roughly 3.7 MB a day.
 
-In addition we have the data textures. On my local machine these took up 221 MB overall, or 22.1 MB a day
+In addition to the database tables we have the data textures themselves (stored separately on disk). On my local machine these took up 221 MB overall, or 22.1 MB a day
 
 Combining these equates to a very rough estimate of 25.8 MB added daily by our processes.
 
