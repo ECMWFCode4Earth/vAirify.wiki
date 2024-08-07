@@ -23,6 +23,8 @@ According to Mongo the storage size of these databases was:
 | in_situ_data  | 12.88 MB |
 | data_textures | 28.67 kB |
 
+![image](https://github.com/user-attachments/assets/2476005b-7ce0-4c98-8b25-572abb94eb2b)
+
 This translates to roughly 3.7 MB a day.
 
 In addition we have the data textures. On my local machine these took up 221 MB overall, or 22.1 MB a day
