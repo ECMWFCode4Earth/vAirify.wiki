@@ -46,3 +46,6 @@ Set default to 1 to test.
 Works fine
 ![image](https://github.com/user-attachments/assets/378e2de9-a08c-4569-bcc1-acdc7e777f26)
 Putting anything other than an int gives an error, which is to be expected
+
+Conclusion:
+Everything seem to work as expected
