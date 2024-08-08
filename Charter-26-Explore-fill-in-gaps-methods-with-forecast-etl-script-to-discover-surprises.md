@@ -44,4 +44,5 @@ Should have outputted 7 days worth of data however I think there was an issue wi
 Set default to 1 to test.
 ![image](https://github.com/user-attachments/assets/eac19e71-7150-45d7-a011-06605c938339)
 Works fine
-
+![image](https://github.com/user-attachments/assets/378e2de9-a08c-4569-bcc1-acdc7e777f26)
+Putting anything other than an int gives an error, which is to be expected
