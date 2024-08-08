@@ -38,4 +38,4 @@ Not supported
 Running without FORECAST_RETRIEVAL_PERIOD:
 ![image](https://github.com/user-attachments/assets/53f32432-8167-441f-9535-bea92a0e8570)
 ![image](https://github.com/user-attachments/assets/f090c898-0031-4758-aa5e-65e65735211b)
-Should have 
+Should have outputted 7 days worth of data however I think there was an issue with my laptop / internet that caused it to take a long time then fail. For others it seems to be running fine.
