@@ -39,3 +39,9 @@ Running without FORECAST_RETRIEVAL_PERIOD:
 ![image](https://github.com/user-attachments/assets/53f32432-8167-441f-9535-bea92a0e8570)
 ![image](https://github.com/user-attachments/assets/f090c898-0031-4758-aa5e-65e65735211b)
 Should have outputted 7 days worth of data however I think there was an issue with my laptop / internet that caused it to take a long time then fail. For others it seems to be running fine.
+
+![image](https://github.com/user-attachments/assets/aa5c6b18-2643-4340-9091-f8867ed2c1f7)
+Set default to 1 to test.
+![image](https://github.com/user-attachments/assets/eac19e71-7150-45d7-a011-06605c938339)
+Works fine
+
