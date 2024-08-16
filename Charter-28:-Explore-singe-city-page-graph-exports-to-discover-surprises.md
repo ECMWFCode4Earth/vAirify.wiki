@@ -41,3 +41,5 @@ After changing forecast window date an exporting:
 ![Lisbon - AQI(1)](https://github.com/user-attachments/assets/9baf4d3a-9580-48e7-a27a-ed8db5262fa1)
 ![Lisbon - PM2 5(1)](https://github.com/user-attachments/assets/30e668ef-159f-4603-a1b4-6863916ab1ed)
 ![Lisbon - PM10(1)](https://github.com/user-attachments/assets/f94dbdf3-de83-4512-b89d-3688f1b28639)
+Conclusion:
+Export seems to work ok. Although I did have one unrelated point, we may want to change the line colour determiner to make it so we can control exactly what colours are used as I found an example of a really light coloured line which was really hard to see.
