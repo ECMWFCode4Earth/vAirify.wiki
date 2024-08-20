@@ -19,3 +19,13 @@
 * compare to the table in the UI
 
 ### Notes
+* Time Range: 18 Aug 12:00 - 19 Aug 12:00 UTC
+![image](https://github.com/user-attachments/assets/64149661-e83d-4267-aebb-65ece9832bd2)
+* Relevant forecast valid times for this period
+![image](https://github.com/user-attachments/assets/a4b0fcfe-1caf-473a-a884-3ea2e935c143)
+* Forecast
+  * PM2.5 recorded- 28.9, this value is a value from the range, is assigned the correct timestamp and the value relates to AQI 4 which is the highest reading bracket, NOTE - it is not the highest value, could be that the biggest measurement discrep is at a different reading
+  * PM10 recorded- 50.7, this value is a value from the range, is assigned the correct timestamp and the value relates to AQI 4 which is the highest reading bracket, NOTE - it is not the highest value, could be that the biggest measurement discrep is at a different reading
+  * NO2 recorded - 4.3, this value is a value from the range, is assigned the correct timestamp and the value relates to AQI 1 which is the highest reading bracket, NOTE - it is not the highest value, could be that the biggest measurement discrep is at a different reading
+  * O3 recorded - 54.3, this value is a value from the range, is assigned the correct timestamp and the value relates to AQI 2 which is the highest reading bracket, NOTE - it is not the highest value, could be that the biggest measurement discrep is at a different reading
+  * SO2 recorded - 1.2, this value is a value from the range, is assigned the correct timestamp and the value relates to AQI 1 which is the highest reading bracket, NOTE - it is not the highest value, could be that the biggest measurement discrep is at a different reading
