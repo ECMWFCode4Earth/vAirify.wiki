@@ -29,3 +29,9 @@
   * NO2 recorded - 4.3, this value is a value from the range, is assigned the correct timestamp and the value relates to AQI 1 which is the highest reading bracket, NOTE - it is not the highest value, could be that the biggest measurement discrep is at a different reading
   * O3 recorded - 54.3, this value is a value from the range, is assigned the correct timestamp and the value relates to AQI 2 which is the highest reading bracket, NOTE - it is not the highest value, could be that the biggest measurement discrep is at a different reading
   * SO2 recorded - 1.2, this value is a value from the range, is assigned the correct timestamp and the value relates to AQI 1 which is the highest reading bracket, NOTE - it is not the highest value, could be that the biggest measurement discrep is at a different reading
+
+![image](https://github.com/user-attachments/assets/6949888d-9d9c-44c1-917c-7990ab5ec13d)
+
+Conclusion:
+* Seemingly random which value is when more than one in the same bracket
+* a variance between expected and actual values based on the database data of up to 5%
