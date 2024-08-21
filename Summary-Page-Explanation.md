@@ -7,6 +7,8 @@ In addition the maximum difference and the times they occurred are shown per pol
 
 The page is automatically ordered by the AQI difference column, starting with the absolute value and then preferring positive differences over negative ones, i.e. the order would be 6, 6, -6, 5, -5, -4, 2 etc
 
+Its should be noted that the in-situ measurements on the summary page are gathered across a 3 hour window; the pollutant/AQI value for 06:00 encompasses data from 04:30 - 07:30. This is due to the 3 hourly times used by the forecast, to ensure the figures are comparable.
+
 ***
 
 **Pollutant difference rules**
