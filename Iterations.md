@@ -11,11 +11,11 @@ The following is a suggestion for how the product is built up, with the higher p
 | Iteration  | Label | Description | Status |
 | ------------- | ------------- | ------------- | ------------- |
 |1|Backend|Forecast and in-situ data loaded into a database|Done|
-|2|First AQI graphs|Summary page and city view (graphs of AQI figures only, for the last 5 days)|In Progress|
+|2|First AQI graphs|Summary page and city view (graphs of AQI figures only, for the last 5 days)|Done|
 |3|Target hardware|vAirify running on the target hardware for real usage|Done|
-|4|Pollutants|Addition of graphs for individual pollutants|In Test|
-|5|Stations|Addition of graphs for individual monitoring stations|In Test|
-|6|Deselection|Ability to deselect monitoring stations|In Test|
+|4|Pollutants|Addition of graphs for individual pollutants|Done|
+|5|Stations|Addition of graphs for individual monitoring stations|Done|
+|6|Deselection|Ability to deselect monitoring stations|Done|
 |7|Map view|Incorporation of a map view|In Progress|
 |8|Other data sources|Addition of data sources such as AQICN, Purple Air and ECMWF sources (including ECMWF regional forecasts)||
 |---|---|**Bonus features**|---|
