@@ -32,6 +32,10 @@
 
 ![image](https://github.com/user-attachments/assets/6949888d-9d9c-44c1-917c-7990ab5ec13d)
 
+* retried this as the database data did not include some data from 1.5hrs prior to first measurement date which is needed, still got some variance as described below
+
+![image](https://github.com/user-attachments/assets/e1d00d49-228e-4434-8cb8-1c22c4febc85)
+
 Conclusion:
 * Seemingly random which value is when more than one in the same bracket
-* a variance between expected and actual values based on the database data of up to 5%
+* a variance between expected and actual values based on the database data of up to 4%
