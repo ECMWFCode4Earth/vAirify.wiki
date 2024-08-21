@@ -76,6 +76,7 @@
   * [Charter 25](./Charter-25:-Line-Colours)
   * [Charter 26](./Charter-26-Explore-fill-in-gaps-methods-with-forecast-etl-script-to-discover-surprises)
   * [Charter 27](./Charter-27:-Explore-In‐situ-forecast-plots-with-manual-calculation-to-validate-plot-accuracy)
+  * [Charter 28](./Charter-28:-Explore-production-summary-table-with-reference-to-the-database-to-discover-accuracy)
 
   <br />
 </details>
