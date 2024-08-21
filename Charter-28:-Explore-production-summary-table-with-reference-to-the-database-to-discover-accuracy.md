@@ -39,3 +39,4 @@
 Conclusion:
 * Seemingly random which value is when more than one in the same bracket
 * a variance between expected and actual values based on the database data of up to 4%
+* Raised a possible bug ticket [here](https://github.com/orgs/ECMWFCode4Earth/projects/12/views/1?pane=issue&itemId=75758041)
