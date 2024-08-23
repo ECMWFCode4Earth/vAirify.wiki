@@ -19,3 +19,27 @@
 * compare to the table in the UI
 
 ### Notes
+* target Atlanta (Time Range: 21 Aug 12:00 - 22 Aug 12:00 UTC)
+* in situ query
+{
+  $and: [
+    {
+      measurement_date: {
+        $gte: ISODate("2024-08-21T10:30:00.000Z"),
+        $lte: ISODate("2024-08-22T13:30:00.000Z")
+      }
+    },
+    { name: "Atlanta" }
+  ]
+}
+* forecast query
+{
+  $and: [
+    {
+      forecast_base_time: ISODate(
+        "2024-08-21T12:00:00.000Z"
+      )
+    },
+    { name: "Atlanta" }
+  ]
+}
