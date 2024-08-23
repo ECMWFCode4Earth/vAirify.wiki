@@ -45,3 +45,7 @@
 }
 
 ![image](https://github.com/user-attachments/assets/dd5544bc-159c-4073-9e19-1b654480bf6f)
+
+### Conclusion
+* database data correlates to the UI data displayed in the summary table
+* issue is fixed where previously ifthe measured AQI and forecasted AQI were both 1 for the entire duration of the time, the UI picked the last entry. It now picks the first
