@@ -16,7 +16,7 @@ Zooming in on the vAirify application we can see the solution is made up of 4 ap
 
 Below is an explanation of each of these. They are currently all hosted on a single Linux machine running [Docker](https://www.docker.com/) and [Nginx](https://nginx.org/en/) with [Journald](https://docs.datadoghq.com/integrations/journald/?tab=host) used for logging.
 
-- vAirify UI : A dockerised React user interface to highlight differences between the actual and forecasted pollutants. This includes a summary page to show global patterns and give a breadth of information across multiple cities, as well as a more detailed city view to display finer grained information.
+- vAirify UI : A dockerised React user interface to highlight differences between the actual and forecasted pollutants. This includes a summary page to show global patterns and give a breadth of information across multiple cities with AG Grid, as well as a more detailed city view to display finer grained information using eCharts. There is also a map showing the various measurement stations using MapLibre and OpenStreetMap.
 - vAirify API : A dockerised Python Fast API instance serving the UI with information from the Mongo DB store
 - Bitmap Image Store : This is a store of forecast data that has been preprocessed from raw GRIB files into bitmap data textures; in effect pictoral snapshots of global pollutant data at various times. This allows us to overlay these images onto a world map to show the forecasted movement of pollutants on a global scale. 
 For simplicity these are currently stored in a docker volume by the forecast ETL on the disk of the host machine. These are then referenced directly from, and served as static files by, the UI.
