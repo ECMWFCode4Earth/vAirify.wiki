@@ -78,7 +78,7 @@
   * [Charter 27](./Charter-27:-Explore-In‐situ-forecast-plots-with-manual-calculation-to-validate-plot-accuracy)
   * [Charter 28](./Charter-28:-Explore-production-summary-table-with-reference-to-the-database-to-discover-accuracy)
   * [Re‐execute: Charter 28](./Re‐execute:-Charter-28:-Explore-production-summary-table-with-reference-to-the-database-to-discover-accuracy)
-  * [Charter 29](./Explore-QA--local-database-with-deleted-items-to-discover-if-fill-in-gaps-method-is-working-as-anticipated)
+  * [Charter 29](./Charter-29:-Explore-QA-local-database-with-deleted-items-to-discover-if-fill-in-gaps-method-is-working-as-anticipated)
 
   <br />
 </details>
