@@ -15,13 +15,14 @@
 - Seed db with 7 days worth of data. forecast and in-situ
 - Each day will have data
 - Select forecast window and ensure that only data within said window is shown on the summary table
+- test at 00:00 and 12:00 times
 
 
 ### Notes
 There are also another 6000+ documents in the DB. These should not show up at all on any options. 
 
 Conclusion:
-API filtering is working as expected.
+API filtering is working as expected for 00:00
 Window 1:
 ![image](https://github.com/user-attachments/assets/0aad3e59-9508-4e03-baee-4765750bd3dc)
 Window 2:
@@ -33,3 +34,4 @@ Window 4:
 Window 5:
 ![image](https://github.com/user-attachments/assets/84b20c19-7a7f-4f07-849a-5f70999a0a30)
 
+Same occurence for base time of 12:00 with measurements from noon to midnight
