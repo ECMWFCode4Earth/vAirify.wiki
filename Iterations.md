@@ -21,6 +21,6 @@ The following is how the product was built up, with the higher priority features
 |---|---|**Future iterations**|---|
 |9|Map view|Incorporation of a global map view|In Progress|
 |10|Public use|Something that is available to the general public (e.g. something the ECMWF Press Office could point people to, or something to support the joint EUMETSAT / ESA / ECMWF training course in September) ||
-|11|Historical data|Ability to see a month of historical data||
+|11|Historical data|Ability to see a month of historical data|In Progress|
 |12|Forecast length|Ability to choose forecast window of zero (T=0, which is observation data only)||
 |13|Other data sources|Addition of data sources such as AQICN, Purple Air and ECMWF sources (including ECMWF regional forecasts)||
