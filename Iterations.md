@@ -4,9 +4,9 @@
 * Final Code for Earth Day:		Wednesday 18th September
 
 # Iterations
-We are looking at building vAirify in an iterative manner, adding a small bit at a time so that we can get feedback and quickly incorporate that feedback.
+We built vAirify in an iterative manner, adding a small bit at a time so that we could get feedback and quickly incorporate that feedback.
 
-The following is a suggestion for how the product is built up, with the higher priority features being added first.
+The following is how the product was built up, with the higher priority features being added first.  Suggestions for future development are included at the bottom.
 
 | Iteration  | Label | Description | Status |
 | ------------- | ------------- | ------------- | ------------- |
