@@ -50,7 +50,7 @@
   <summary>Manual Test Charters</summary>
   <br />
 
-  * [Charter 1](./Charter-1:-Explore-forecast-database-with-reference-to-latest-air-quality-forecasts-for-the-list-of-the-CNN-cities-to-discover-if-pollutant-values-are-correct-for-given-cities.)
+  * [Charter 1: Explore forecast database with reference to latest air quality forecasts for the list of the CNN cities to discover if pollutant values are correct for given cities](./Charter-1:-Explore-forecast-database-with-reference-to-latest-air-quality-forecasts-for-the-list-of-the-CNN-cities-to-discover-if-pollutant-values-are-correct-for-given-cities.)
   * [Charter 2](./Charter-2:-Explore-backend-performance-to-discover-surprises)
   * [Charter 3](./Charter-3:-Explore-retrieved-forecast-range-using-different-cities-to-discover-if-range-is-implemented-correctly)
   * [Charter 4](./Charter-4:-source,-entity,-sensor_type-exploration)
