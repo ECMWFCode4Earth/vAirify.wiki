@@ -1,4 +1,4 @@
-# Code Labs (YET TO ADD ALL SCREEN SHOTS)
+# Code Labs
 
 First navigate to: https://colab.research.google.com/
 
