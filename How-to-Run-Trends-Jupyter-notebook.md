@@ -9,5 +9,6 @@ Then you should see open notebook:
 Click on the GitHub tab on the left-hand side of that menu.
 
 Then enter the repo link: https://github.com/ECMWFCode4Earth/vAirify into the search bar as shown below:
+![image](https://github.com/user-attachments/assets/8fe6e3eb-f421-4790-851a-1a5a2bb349e4)
 
 Then click the trends-notebook.ipynb and it should open. Follow the instructions in the notebook to continue.
