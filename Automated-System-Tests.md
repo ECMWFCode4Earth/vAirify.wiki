@@ -7,11 +7,11 @@ These tests provide a quick and easy way to ensure that the various processes wi
 ## Where?
 There are two suites, they can be found in the following locations:
 
-### air-quality-ui
-The suite for the dashboard can be found in the `system_tests` directory in the `air-quality-ui` directory.
+* ### air-quality-ui
+  * The suite for the dashboard can be found in the `system_tests` directory in the `air-quality-ui` directory.
 
-### air-quality-backend
-The suite for the backend elements of vAirify can be found in the `system_tests` directory in `air-quality-backend`.
+* ### air-quality-backend
+  * The suite for the backend elements of vAirify can be found in the `system_tests` directory in `air-quality-backend`.
 
 ## When?
 These test frameworks should be run when you have finished changing parts of vAirify and before you commit the changes to the main code base. 
