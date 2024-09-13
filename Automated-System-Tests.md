@@ -16,22 +16,22 @@ There are two suites, they can be found in the following locations:
   * The suite for the backend elements of vAirify can be found in the `system_tests` directory in `air-quality-backend`.
 
 ## When?
-These test frameworks should be run when you have finished changing parts of vAirify and before you commit the changes to the main code base. 
+These test frameworks should be run when you have finished changing parts of vAirify and before the code is deployed. 
 
 ## How?
 To run two suites follow the steps below:
 
 ### air-quality-ui
-The ui dashboard tests use the `playwright` framework. This is a framework that allows you to automate the UI and assert values and components are correctly displayed.
+The UI dashboard tests use the `playwright` framework. This is a framework that allows you to automate the UI and assert values and components are correctly displayed. This will need to be installed locally, follow the directions in their documentation.
 
-To run these tests, from the `air-quality-ui` directory run the following command:
+To run all tests in a headless manner, from the `air-quality-ui` directory run the following CLI command:
 
 ```
     npx playwright test
 ```
 when the tests have completed a webpage will load to show the results of each test.
 
-If you want to run individual tests from a UI, add the `ui` flag and a UI will load that allow you to select individual tests to run.
+If you want to run individual tests from a UI, add the `ui` flag and a UI will load that allow you to select individual tests to run. This has many features to visualise the test execution and explore network calls or errors. 
 ```
     npx playwright test --ui
 ```
