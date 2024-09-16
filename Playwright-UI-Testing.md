@@ -6,13 +6,13 @@ There are also options to run the same browsers on mobile viewports.
 
 ## How does it work?
 A basic Playwright UI test will navigate to the specified page and carry out various actions or user flows. Then an assertion will be made at the end of the test. 
-If there are 10 things that the application must always do. Instead of doing every single step manually when there are new changes, a test suite can take care of it automatically either running it on the new feature or actually having it as part of a pipeline to stop potentially application breaking code from being committed into the main branch.
+If there are 10 things that the application must always do, then a test suite can take care of it automatically: by either running it on the new feature branch or actually having it as part of a pipeline. This means that if any system regressions can be caught swiftly.
 
 ## API mocking 
 Playwright also provides [API Mocking](https://playwright.dev/docs/mock) functionality.
-By mocking the API response, we make sure to use the same data each time. This is useful as it becomes increasingly difficult to write tests for data that is always changing. Mocking makes it easier to write tests as you are always expecting the same data. Making it straight forward to write assertions against it.
+By mocking the API response, we make sure to use the same data each time. This is useful as it becomes increasingly difficult to write tests for data that is always changing. Mocking makes it easier to write tests as you are always expecting the same data, making it straight forward to write assertions against it.
 
-We have efficiently mocked object data using partially overridden interfaces. WHich allows us to have default object and then only change what we need in the specific test.
+We have efficiently mocked object data using partially overridden interfaces. Which allows us to have default object and then only change what we need in the specific test.
 See -> vAirify\air-quality-ui\system_tests\utils\mocked_api.ts
 
 
