@@ -6,7 +6,7 @@ There are also options to run the same browsers on mobile viewports.
 
 ## How does it work?
 A basic Playwright UI test will navigate to the specified page and carry out various actions or user flows. Then an assertion will be made at the end of the test. 
-If there are 10 things that the application must always do, then a test suite can take care of it automatically: by either running it on the new feature branch or actually having it as part of a pipeline. This means that if any system regressions can be caught swiftly.
+If there are 10 things that the application must always do, then a test suite can take care of it automatically: by either running it on the new feature branch or actually having it as part of a CI/CD pipeline. This means that any system regressions can be caught swiftly.
 
 ## API mocking 
 Playwright also provides [API Mocking](https://playwright.dev/docs/mock) functionality.
