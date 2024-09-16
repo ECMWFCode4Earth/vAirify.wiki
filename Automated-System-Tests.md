@@ -44,7 +44,13 @@ At times you may want to debug tests so you can visually see the test flow and w
 ### air-quality-backend
 To run the backend system tests, ensure that the conda environment (the same as required to run the ETL scripts) is activated.
 
-A local database for the tests to execute against is recommended as several tests seed data to the database. To create one, set up a local MongoDB collection and follow the instructions in the `deployment\database\liquibase\liquibase.md`. Once established, verify that in the `air-quality-backen` `.env` the `MONGO_DB_URI` is correct and then set the `MONGO_DB_NAME` to the name of the collection that will be used for running the tests against.
+A local database for the tests to execute against is recommended as several tests seed data to the database. To create one, set up a local MongoDB collection and follow the instructions in the `deployment\database\liquibase\liquibase.md`. 
+
+Once established, navigate to the `.env` of the `air-quality-backend`
+* verify the `MONGO_DB_URI` is set to the correct value 
+* set the `MONGO_DB_NAME` to the name of the collection that will be used for running the tests against.
+* set `FORECAST_RETRIEVAL_PERIOD=0` - stops the tests requesting 7 days of data to fill in missing gaps in database - faster!
+* set `IN_SITU_RETRIEVAL_PERIOD=0` - stops the tests requesting 7 days of data to fill in missing gaps in database - faster!
 
 Then from the root directory for the backend (`air-quality-backend`) run the following command in your terminal:
 
