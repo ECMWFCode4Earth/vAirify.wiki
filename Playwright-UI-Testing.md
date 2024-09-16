@@ -1,10 +1,14 @@
-Playwright is a test automation tool. It allows us to create a tests that cover how the application should always behave. 
+## What is Playwright? 
+Playwright is a test automation library. It allows us to create a tests that cover how the application should always behave. 
 It is mostly used in regression testing i.e we write tests and if they fail then the team will decide if the original application has regressed or whether the test just needs to be updated. 
 Playwright mainly runs on 3 default browsers Chrome, Firefox, Webkit (safari) 
 There are also options to run the same browsers on mobile viewports.  
 
+## How does it work?
 A basic playwright UI test will navigate to the specified page and carry out various actions or user flows. Then an assertion will be made at the end of the test. 
 We can have 10 things that the application must always do. Instead of doing every single step manually when there are new changes, a test suite can take care of it by either running it on the new feature or actually having it as part of a pipeline to stop potentially application breaking code from being committed into the main branch.
+
+## Structure
 
 ![image](https://github.com/user-attachments/assets/0ec2da14-a892-4e90-9a22-80f86d7ba165)
 
@@ -20,6 +24,8 @@ For example, a test that cycles through each of the grid cells and returns an ar
 
 Utils - These are just various files to help out with mocking and methods that are more generalised. Meaning that they don't exactly fit into a page object model of any sort.
 
+
+## The Page Object Model
 
 In a typical Playwright test we will have the test itself locating the page elements in various ways. e.g. by role, label or text. 
 We have used the "page object model" design pattern in which we create classes for pages and components. This means that we have all of our actual test logic inside those models and simply call the methods into our tests. 
