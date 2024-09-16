@@ -22,7 +22,7 @@ These test frameworks should be run when you have finished changing parts of vAi
 To run two suites follow the steps below:
 
 ### air-quality-ui
-The UI dashboard tests use the `playwright` framework. This is a framework that allows you to automate the UI and assert values and components are correctly displayed. This will need to be installed locally, follow the directions in their documentation.
+The UI dashboard tests use the `Playwright` framework. This allows you to automate the UI and assert values and components are correctly displayed. It will need to be installed locally, follow the directions in [their documentation](https://playwright.dev/).
 
 To run all tests in a headless manner, from the `air-quality-ui` directory run the following CLI command:
 
