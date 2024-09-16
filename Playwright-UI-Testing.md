@@ -10,7 +10,7 @@ If there are 10 things that the application must always do. Instead of doing eve
 
 ## API mocking 
 Playwright also provides [API Mocking](https://playwright.dev/docs/mock) functionality.
-By mocking the API response, we make sure to use the same data each time. This is useful as it becomes increasingly difficult to write tests for data that is always changing. Mocking makes it easier to write tests as you are always expecting the same data. Making it easy to write assertions against it.
+By mocking the API response, we make sure to use the same data each time. This is useful as it becomes increasingly difficult to write tests for data that is always changing. Mocking makes it easier to write tests as you are always expecting the same data. Making it straight forward to write assertions against it.
 
 We have efficiently mocked object data using partially overridden interfaces. WHich allows us to have default object and then only change what we need in the specific test.
 See -> vAirify\air-quality-ui\system_tests\utils\mocked_api.ts
@@ -38,9 +38,11 @@ Utils - These are just various files to help out with mocking and methods that a
 In a typical Playwright test we will have the test itself locating the page elements in various ways. e.g. by role, label or text. [Locators](https://playwright.dev/docs/locators) 
 We have used the "[Page Object Model](https://playwright.dev/docs/pom)" design pattern in which we create classes for pages and components. This means that we have all of our actual test logic inside those models and simply call the methods into our tests. 
 Pros
-- Reduces repetition
+- Reduces repetition.
 - Cleans up test files to only actually setup assertion data and assertion action
 - If an element is changed in some way, then all we have to do is update the locators in the page object model (this saves us from having to manually edit many tests) 
 - If the functionality somehow changes, all we have to do is change some of the functional logic within the page object and the actual tests can stay untouched.
+- Tests have improved readability
+
 
 
