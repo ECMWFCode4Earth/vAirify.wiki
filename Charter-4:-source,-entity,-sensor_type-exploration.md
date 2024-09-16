@@ -1,5 +1,6 @@
 # Charter:
 _Explore source, entity and sensor type with a JSON response editing tool to observe the handling of bad input_
+### Status: Decision was made to not do this 
 
 ### Testers:
 •	Maxwell Nyamunda
