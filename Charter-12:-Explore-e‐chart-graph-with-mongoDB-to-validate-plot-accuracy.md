@@ -19,6 +19,7 @@
 
 # Test Approach:
 - After running both scripts, check that the graph data displayed is accurate based on the basetime and valid times in mongo DB. This will only be checking `overall_aqi_level `to whats on the echart plot
-# Notes:
+# Notes: This will only be checking `overall_aqi_level` echart plots
 
 # Conclusion: 
+Data is plotted correctly on overall AQI chart
