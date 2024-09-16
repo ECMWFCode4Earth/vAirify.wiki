@@ -19,7 +19,7 @@ There are two suites, they can be found in the following locations:
 These test frameworks should be run when you have finished changing parts of vAirify and before the code is deployed. 
 
 ## How?
-To run two suites follow the steps below:
+To run the suites follow the steps below:
 
 ### air-quality-ui
 The UI dashboard tests use the `Playwright` framework. This allows you to automate the UI and assert values and components are correctly displayed. It will need to be installed locally, follow the directions in [their documentation](https://playwright.dev/).
