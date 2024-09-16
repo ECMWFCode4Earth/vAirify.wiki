@@ -7,7 +7,7 @@ Welcome to the vAirify wiki!  The sidebar lists some useful pages, but if you ar
 * [[Exploratory Notebooks|Exploratory Notebooks]]
 * [Backend README](https://github.com/ECMWFCode4Earth/vAirify/tree/main/air-quality-backend#readme)
 * [UI README](https://github.com/ECMWFCode4Earth/vAirify/tree/main/air-quality-ui#readme)
-* Test Strategy and Test Basics in the Testing section of the sidebar
+* Test Strategy, Test Basics and exploratory test charters can be found in the Testing section of the sidebar
 
 An example of something interesting in the data is shown below.  This graph shows the level of PM 2.5 observed in Los Angeles between 12:00 UTC on the 4th July 2024 and 06:00 UTC on 6th July 2024.  Spikes were seen in other US cities, they are likely to be due to the Independence Day fireworks (see [this BBC article](https://www.bbc.com/future/article/20240703-how-4-july-fireworks-pollute-the-air-and-might-damage-your-health#:~:text=In%20some%20areas%2C%20the%20concentration,California%20in%202019%20and%202020.)).  To see this data in vAirify set the Forecast Base Date to 04/07/2024 12:00.
 
