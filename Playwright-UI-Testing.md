@@ -6,13 +6,20 @@ There are also options to run the same browsers on mobile viewports.
 A basic playwright UI test will navigate to the specified page and carry out various actions or user flows. Then an assertion will be made at the end of the test. 
 We can have 10 things that the application must always do. Instead of doing every single step manually when there are new changes, a test suite can take care of it by either running it on the new feature or actually having it as part of a pipeline to stop potentially application breaking code from being committed into the main branch.
 
-![image](https://github.com/ECMWFCode4Earth/vAirify/assets/142179888/47b626b9-13d5-45b6-a3c1-3317bf3e988b)
+![image](https://github.com/user-attachments/assets/0ec2da14-a892-4e90-9a22-80f86d7ba165)
+
 
 Here is the folder structure for playwright ui/e2e tests. 
+
 End to end (e2e) - These tests navigate through the application invoking many different methods and functions. Ideally tests will cover the "Happy path" and the "Unhappy Path": What should happen ideally and what shouldn't happen. An example of a happy path is "As a user I open up the application and I should see a grid of many cities with pollutant information. An unhappy path could be, "If I try to search for a city that doesn't exist then I should be met with a clear error message".
+
+Pages - They don't necessarily have to be "Pages" They can also be components like the banner. We write methods that are specific to the page/component in here. 
 
 UI - These tests are mainly focusing on how things should look as opposed to what should happen.
 For example, a test that cycles through each of the grid cells and returns an array. By looking at the data you have mocked as a tester you should be able to create another array of how you expect the data to look. Then a test can be written to compare both arrays.
+
+Utils - These are just various files to help out with mocking and methods that are more generalised. Meaning that they don't exactly fit into a page object model of any sort.
+
 
 In a typical Playwright test we will have the test itself locating the page elements in various ways. e.g. by role, label or text. 
 We have used the "page object model" design pattern in which we create classes for pages and components. This means that we have all of our actual test logic inside those models and simply call the methods into our tests. 
