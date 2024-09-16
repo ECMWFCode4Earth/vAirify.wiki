@@ -46,7 +46,7 @@ To run the backend system tests, ensure that the conda environment (the same as 
 
 A local database for the tests to execute against is recommended as several tests seed data to the database. To create one, set up a local MongoDB collection and follow the instructions in the `deployment\database\liquibase\liquibase.md`. 
 
-Once established, navigate to the `.env` of the `air-quality-backend`
+Once established, navigate to the `.env` of the `air-quality-backend` - this should already be set up following the instructions in the backend [README](https://github.com/ECMWFCode4Earth/vAirify/tree/main/air-quality-backend#setup-env-file), however needs modifying
 * verify `MONGO_DB_URI=mongodb://localhost:27017` is set
 * set the `MONGO_DB_NAME` to the name of the collection that will be used for running the tests against.
 * set `FORECAST_RETRIEVAL_PERIOD=0` - stops the tests requesting 7 days of data to fill in missing gaps in database - faster!
