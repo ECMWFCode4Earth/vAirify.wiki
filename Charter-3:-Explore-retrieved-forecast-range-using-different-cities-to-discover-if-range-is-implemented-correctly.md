@@ -1,4 +1,4 @@
-## Charter: Explore backend performance to discover surprises
+## Charter: Explore retrieved forecast range using different cities to discover if range is implemented correctly
 
 ### Testers:
 * Mike Walker-Rose
