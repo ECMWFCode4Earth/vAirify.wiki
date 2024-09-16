@@ -15,4 +15,6 @@ ECMWF AQI chart
 Manually check mocked or real plots. Analyse where the plot is and check if it is in the right colour segment. e.g. All Ozone points between 0 and 50 should be inside the same colour band. (Green or the ECMWF equivalent)
 
 ### Notes
+
 ### Conclusion
+AQI bands match up to plotted points as expected. Automated snapshots also cover this.
