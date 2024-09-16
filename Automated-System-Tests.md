@@ -1,10 +1,10 @@
 ## What?
-vAirify has a suite of automated system tests, there is one for the backend API and scripts and another for the UI dashboard.
+vAirify has a suite of automated system tests that can be run against the most main branch of the code locally. There is one for the backend API and scripts and another for the UI dashboard.
 
 ## Why?
-These tests provide a quick and easy way to ensure that the various processes within vAirify are working as expected. For example, if changes have been made to the UI, run the playwright tests to ensure everything is still running as expected. 
+These tests provide a quick and easy way to ensure that the various processes within vAirify are working as expected. For example, if changes have been made to the UI, run the Playwright tests to ensure everything is still working as expected and no regression has been introduced. 
 
-This allows early detection of anything that may have broken, before it has been deployed. The tests have been written to cover specific risks, or to verify the acceptance criteria of features we have developed are met 
+This allows early detection of anything that may have broken before it is subsequently deployed. The tests have been written to cover specific risks, or to verify the acceptance criteria of features we have developed are met 
 
 ## Where?
 There are two suites, they can be found in the following locations:
