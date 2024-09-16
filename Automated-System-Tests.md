@@ -36,6 +36,11 @@ If you want to run individual tests from a UI, add the `ui` flag and a UI will l
     npx playwright test --ui
 ```
 
+At times you may want to debug tests so you can visually see the test flow and where they are failing. The debug flag will open up a browser and a playwright inspector. This will let you "step over" which executes each test step sequentially allowing you to see the exact moment of failure 
+```
+    npx playwright test --debug
+```
+
 ### air-quality-backend
 To run the backend system tests, ensure that the conda environment (the same as required to run the ETL scripts) is activated.
 
