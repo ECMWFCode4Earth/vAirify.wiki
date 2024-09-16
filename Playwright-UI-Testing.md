@@ -25,12 +25,12 @@ Here is the folder structure for playwright ui/e2e tests.
 
 These tests navigate through the application invoking many different methods and functions. Ideally tests will cover the "Happy path" and the "Unhappy Path": What should happen ideally and what shouldn't happen. An example of a happy path is "As a user I open up the application and I should see a grid of many cities with pollutant information. An unhappy path could be, "If I try to search for a city that doesn't exist then I should be met with a clear error message".
 
-Pages - They don't necessarily have to be "Pages" They can also be components like the banner. We write methods that are specific to the page/component in here. 
+**Pages** - They don't necessarily have to be "Pages" They can also be components like the banner. We write methods that are specific to the page/component in here. 
 
-UI - Tests are mainly focusing on how things should look as opposed to what should happen.
+**UI** - Tests are mainly focusing on how things should look as opposed to what should happen.
 For example, a test that cycles through each of the grid cells and returns an array. By looking at the data you have mocked as a tester you should be able to create another array of how you expect the data to look. Then a test can be written to compare both arrays.
 
-Utils - These are just various files to help out with mocking and methods that are more generalised. Meaning that they don't exactly fit into a page object model of any sort.
+**Utils** - These are just various files to help out with mocking and methods that are more generalised. Meaning that they don't exactly fit into a page object model of any sort.
 
 
 ## The Page Object Model
