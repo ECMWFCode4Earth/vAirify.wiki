@@ -16,4 +16,4 @@ Observe and report any concerning behaviour,
 
 ### Notes
 ### Conclusion
-
+Anomalous data such as signs can be edited into a document, but they don't show on the dashboard
