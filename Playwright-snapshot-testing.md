@@ -50,7 +50,7 @@ Updating snapshots requires some time to manually check that the new updated ima
 1. Sit down with developers to confirm whether or not certain snapshots should be updated based on new implementation.
  - This could also mean going through a code review to spot new functionality that could affect any snapshots.
 2. If there are new changes then you may need to update your test steps or locators to facilitate this.
-3. Once happy, run the test with `--update-snapshots` to create a new comparison image. The name will remain the same but the snapshot will update.
+3. Once happy, run the test with `--update-snapshots` to create a new comparison image. The name will remain the same, but the snapshot will update.
 
 
 ## Notes
