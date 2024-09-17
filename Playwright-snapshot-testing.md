@@ -62,10 +62,13 @@ By default this is zoomed in to the most recent in-situ plot but can be zoomed o
 
 
 
-### Updating snapshots
+### Snapshot maintenance
 Updating snapshots requires some time to manually check that the new updated image is correct. 
-- It is best to snapshot a period where the chart is fully zoomed out. This allows more information to be on the chart. Therefore more pixel diferences can be caught.
-- These images are set to match at a ratio of 1 so a single pixel difference will fail the test.
+1. Sit down with developers to confirm whether or not certain snapshots should be updated based on new implementation.
+ - This could also mean going through a code review to spot new functionality that could affect any snapshots.
+2. If there are new changes then you may need to update your test steps or locators to facilitate this.
+3. Once happy, run the test with `--update-snapshots` to create a new comparison image. The name will remain the same but the snapshot will update.
+
 
 ## Notes
 Note that upon taking a snapshot it will be added to a new directory named after the related .spec.ts file. 
