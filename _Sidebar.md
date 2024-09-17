@@ -40,7 +40,7 @@
 
   * [Test Strategy](./Vairify-Test-Strategy-1.1)
   * [Test Basics](./Automated-System-Tests)
-  * [Playwright UI E2E Testing](./Playwright-UI-e2e-testing)
+  * [Playwright UI Testing](./Playwright-UI-testing)
   * [Playwright Snapshot Testing](./Playwright-snapshot-testing)
 
   <br />
