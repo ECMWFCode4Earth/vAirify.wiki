@@ -17,8 +17,7 @@ Example of snapshot method called in test.
 
 Above is a simple test which is asserting that once all the user flows have been executed such as setting the `base_date` the final UI should look like so:
 
-![image](https://github.com/user-attachments/assets/41dc563b-c7ce-449f-8604-ff61d0208759)
-
+![image](https://github.com/user-attachments/assets/fea4b7fa-e480-4c6a-8a14-8ad385a68181)
 Here some mock data has been added to make PM2.5 cause a plot of AQI 3 on the in-situ line.
 
 ![image](https://github.com/user-attachments/assets/fab4c384-5b6b-41e9-928f-ba0240e2c4f0)
