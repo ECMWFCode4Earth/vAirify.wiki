@@ -38,7 +38,7 @@
   <summary>Testing</summary>
   <br />
 
-  * [Test Strategy](./Vairify-Test-Strategy-1.1)
+  * [Test Strategy](./Vairify-Test-Strategy-1.4)
   * [Test Basics](./Automated-System-Tests)
   * [Playwright UI Testing](./Playwright-UI-testing)
   * [Playwright Snapshot Testing](./Playwright-snapshot-testing)
