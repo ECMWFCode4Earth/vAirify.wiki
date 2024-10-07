@@ -1,5 +1,5 @@
 # Purpose
-This document is for capturing who is responsible for what.
+This document is for capturing who is responsible for what within the delivery team.
 # Delivery Manager
 * Has overall responsibility for delivery against the challenge objectives and is the main point of contact for the ECMWF
 * Is responsible for ensuring that the requirements are well understood and that the team is focussed on the most valuable work
