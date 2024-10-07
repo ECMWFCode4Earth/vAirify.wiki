@@ -7,7 +7,7 @@
   <br />
 
   * [Product Description](./Product-Description)
-  * [Roles and Responsibilities](./Roles and Responsibilities)
+  * [Roles and Responsibilities](./Roles-and-Responsibilities)
   * [User Roles and Goals](./User-Roles-&-Goals)
   * [Architectural Design](./Architectural-Design)
   * [Iterations](./Iterations)
