@@ -1,3 +1,6 @@
+NOTE:
+The links on this page are now outdated as new docs have been released. See here: https://docs.openaq.org/about/about 
+
 According to the [challenge details](https://github.com/ECMWFCode4Earth/challenges_2024/issues/17), the in situ air quality measurement data is available from the ECMWF, or via OpenAQ API for additional locations. 
 
 # OpenAQ API
