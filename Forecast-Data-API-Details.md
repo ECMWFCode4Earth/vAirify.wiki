@@ -38,7 +38,7 @@ The response format specified is GRIB. This is a file that will contain the resp
 
 ## Sample Python Code for above
 
-import cdsapi
+    import cdsapi
 
     c = cdsapi.Client()
 
