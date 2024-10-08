@@ -77,6 +77,7 @@ Parameters with an unclear use case for our work at this time:
 The [Swagger](https://api.openaq.org/docs#/v2/measurements_get_v2_measurements_get) shows a successful response as a 200 response returning a JSON with data, or if there is a validation error it should throw a 422 with a JSON response.
 
 Sample Python code to make the GET request with parameters to get measurements endpoint, and print the response to the terminal.
+
 `
 import json
 import requests
@@ -99,7 +100,7 @@ def test_get_measurements_within_5km_of_coordinates_and_print_response():
 
     payload = {}
     headers = {
-        'accept': 'application/json'
+        "accept": "application/json"
     }
 
     try:
