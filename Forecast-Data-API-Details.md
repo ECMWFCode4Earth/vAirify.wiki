@@ -40,25 +40,25 @@ The response format specified is GRIB. This is a file that will contain the resp
 
 import cdsapi
 
-c = cdsapi.Client()
+    c = cdsapi.Client()
 
-c.retrieve(
-    'cams-global-atmospheric-composition-forecasts',
-    {
-        'date': '2024-04-18/2024-04-18',
-        'type': 'forecast',
-        'format': 'grib',
-        'variable': [
-            'particulate_matter_10um', 'particulate_matter_2.5um', 'total_column_nitrogen_dioxide',
-            'total_column_ozone', 'total_column_sulphur_dioxide',
-        ],
-        'time': '00:00',
-        'leadtime_hour': [
-            '24', '48', '72',
-            '96', '120',
-        ],
-    },
-    'download.grib')
+    c.retrieve(
+        'cams-global-atmospheric-composition-forecasts',
+        {
+            'date': '2024-04-18/2024-04-18',
+            'type': 'forecast',
+            'format': 'grib',
+            'variable': [
+                'particulate_matter_10um', 'particulate_matter_2.5um', 'total_column_nitrogen_dioxide',
+                'total_column_ozone', 'total_column_sulphur_dioxide',
+            ],
+            'time': '00:00',
+            'leadtime_hour': [
+                '24', '48', '72',
+                '96', '120',
+            ],
+        },
+        'download.grib')
 
 ## Issues / Limitations
 
