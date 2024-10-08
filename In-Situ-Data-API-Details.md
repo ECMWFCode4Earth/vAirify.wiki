@@ -79,6 +79,7 @@ The [Swagger](https://api.openaq.org/docs#/v2/measurements_get_v2_measurements_g
 Sample Python code to make the GET request with parameters to get measurements endpoint, and print the response to the terminal.
 
 `
+
 import json
 import requests
 
