@@ -94,21 +94,6 @@ order_by = "datetime"
 radius = "5000"
 
 
-def test_get_measurements_within_5km_of_coordinates_and_print_response():
-    url = ("{}?date_from={}&date_to={}&limit={}&page={}&offset={}&sort={}&coordinates={}&order_by={}&radius={}"
-           .format(endpoint, date_from, date_to, limit, page, offset, sort, coordinates, order_by, radius))
-
-    payload = {}
-    headers = {
-        "accept": "application/json"
-    }
-
-    try:
-        response = requests.request("GET", url, headers=headers, data=payload)
-        json_str = json.dumps(response.json(), indent=4)
-        print(json_str)
-    except Exception as e:
-        print("An error occurred:", e)
 `
 # Of Note
 
