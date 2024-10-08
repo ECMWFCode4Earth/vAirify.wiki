@@ -17,12 +17,9 @@ Parameters with a clear relevant use case for our work:
 country_id (Limit results by a certain country using two digit country ID) - unclear how to get list of these
 
 * date_from
-
-    > *  takes URL encoded format of YYYY-MM-DDThh%3Amm%3Ass
-
-    > * eg for a date of 2024-04-18T00:00:00 use 2024-04-19T00%3A00%3A00
-
-    > * if you add the parameter more than once you can specify other date ranges to return as well
+> *  takes URL encoded format of YYYY-MM-DDThh%3Amm%3Ass
+> * eg for a date of 2024-04-18T00:00:00 use 2024-04-19T00%3A00%3A00
+> * if you add the parameter more than once you can specify other date ranges to return as well
 
 * date_to - see date_from
 
@@ -53,8 +50,6 @@ can be retrieved using [get locations request](https://docs.openaq.org/reference
 * location - Limit results by the location key name (can be retrieved using [get locations request](https://docs.openaq.org/reference/locations_get_v2_locations_get), appears to be the ‘name’ field
 
 * order_by - takes values: city / country / location / datetime
-
-
 
 Parameters with an unclear use case for our work at this time:
 
@@ -121,17 +116,11 @@ Some “location” / “city” values are in non-Latin-based languages (eg "lo
 ## Filtering by area
 
 * It will be necessary to filter the results of the Get measurements API by location, this can be done several ways, including by using the parameter city. 
-
-    > * However, you need to know the precise value to return the correct locations
-
-    > * using London returns at time of writing 19 locations
-
-    > * The town of “Southend-on-Sea” is within this grouping, yet is 42 miles from the Westminster coordinates using City of London returns 6 more locations
-
+> * However, you need to know the precise value to return the correct locations
+> * using London returns at time of writing 19 locations
+> * The town of “Southend-on-Sea” is within this grouping, yet is 42 miles from the Westminster coordinates using City of London returns 6 more locations
 > *  there could be other values for city that return more - how do we have confidence that we know what locations are in London?
-
 > * This will be more difficult with locations we are not familiar with
-
 > * “PARIS 2E ARRONDISSEMENT” is listed as a city (the coordinates correlate with Paris), nut you won’t find this by filtering by Paris
 
 **It may be more effective for our purposes to use the coordinates and radius functionality to get data from an area**
