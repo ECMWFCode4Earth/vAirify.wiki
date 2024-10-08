@@ -108,7 +108,7 @@ def test_get_measurements_within_5km_of_coordinates_and_print_response():
         json_str = json.dumps(response.json(), indent=4)
         print(json_str)
     except Exception as e:
-        print("An error occurred: ", e)
+        print("An error occurred:", e)
 `
 # Of Note
 
