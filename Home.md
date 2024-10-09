@@ -2,6 +2,8 @@
 
 Welcome to the vAirify wiki!  The sidebar lists some useful pages, but if you are new to vAirify then you might want to start with the following:
 
+* [The vAirify dashboard itself](http://64.225.143.231) (URL correct at the time of writing, user interface optimised for desktop)
+* [Introductory presentation (25 minutes)](https://www.youtube.com/live/9tJbLYfkVDo?t=26545s)
 * [[Product Description|Product Description]]
 * [[Architectural Design|Architectural Design]]
 * [[Exploratory Notebooks|Exploratory Notebooks]]
@@ -10,7 +12,7 @@ Welcome to the vAirify wiki!  The sidebar lists some useful pages, but if you ar
 * Test Strategy, Test Basics and guidance on using Playwright can be found in the Testing section of the sidebar
 * Exploratory test charters can be found in the 'Manual Test Charters' section of the sidebar
 
-An example of something interesting in the data is shown below.  This graph shows the level of PM 2.5 observed in Los Angeles between 12:00 UTC on the 4th July 2024 and 06:00 UTC on 6th July 2024.  Spikes were seen in other US cities, they are likely to be due to the Independence Day fireworks (see [this BBC article](https://www.bbc.com/future/article/20240703-how-4-july-fireworks-pollute-the-air-and-might-damage-your-health#:~:text=In%20some%20areas%2C%20the%20concentration,California%20in%202019%20and%202020.)).  To see this data in vAirify set the Forecast Base Date to 04/07/2024 12:00.
+An example of something interesting in the data is shown below.  This graph shows the level of particulate matter observed in Los Angeles between 12:00 UTC on the 4th July 2024 and 06:00 UTC on 6th July 2024.  Spikes were seen in other US cities, they are likely to be due to the Independence Day fireworks (see [this BBC article](https://www.bbc.com/future/article/20240703-how-4-july-fireworks-pollute-the-air-and-might-damage-your-health#:~:text=In%20some%20areas%2C%20the%20concentration,California%20in%202019%20and%202020.)).  To see this data in vAirify set the Forecast Base Date to 04/07/2024 12:00.
 
-![Los Angeles 22-07-24](https://github.com/user-attachments/assets/abeb8e9f-c8fa-454e-95b2-847aaaf3aa28)
+![Los Angeles - PM2 5 (2)](https://github.com/user-attachments/assets/29c420e1-dc85-4e48-8f37-99ad9b472fd3)
 
