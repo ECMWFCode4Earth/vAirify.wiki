@@ -2,7 +2,7 @@
 
 Welcome to the vAirify wiki!  The sidebar lists some useful pages, but if you are new to vAirify then you might want to start with the following:
 
-* [The vAirify dashboard itself](http://64.225.143.231) (URL correct at the time of writing, user interface optimised for desktop)
+* [The vAirify dashboard itself](http://136.156.139.13) (URL correct at the time of writing, user interface optimised for desktop)
 * [Introductory presentation (25 minutes)](https://www.youtube.com/live/9tJbLYfkVDo?t=26545s)
 * [[Product Description|Product Description]]
 * [[Architectural Design|Architectural Design]]
